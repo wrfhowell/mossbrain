@@ -1,0 +1,143 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 385" width="1080" height="385" style="background:#FFFFFF;font-family:Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif;">
+<rect width="1080" height="385" fill="#FFFFFF"/>
+<text x="540.0" y="24.0" font-size="12.8" font-weight="bold" fill="#0F172A" text-anchor="middle">Figure 1: Tiled Online-Softmax FlashAttention-2 vs. Materialized Attention (Apple M2 Pro, C11 + NEON, d=64)</text>
+<text x="205.0" y="46.0" font-size="11.2" font-weight="bold" fill="#0F172A" text-anchor="middle">(a) Peak Scratchpad Memory (Log Scale)</text>
+<rect x="65.0" y="58.0" width="280.0" height="248.0" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
+<line x1="65.0" y1="306.0" x2="345.0" y2="306.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="59.0" y="309.5" font-size="9.2" font-weight="normal" fill="#334155" text-anchor="end">10 KB</text>
+<line x1="65.0" y1="248.3" x2="345.0" y2="248.3" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="59.0" y="251.8" font-size="9.2" font-weight="normal" fill="#334155" text-anchor="end">100 KB</text>
+<line x1="65.0" y1="190.7" x2="345.0" y2="190.7" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="59.0" y="194.2" font-size="9.2" font-weight="normal" fill="#334155" text-anchor="end">1 MB</text>
+<line x1="65.0" y1="133.0" x2="345.0" y2="133.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="59.0" y="136.5" font-size="9.2" font-weight="normal" fill="#334155" text-anchor="end">10 MB</text>
+<line x1="65.0" y1="75.4" x2="345.0" y2="75.4" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="59.0" y="78.9" font-size="9.2" font-weight="normal" fill="#334155" text-anchor="end">100 MB</text>
+<line x1="65.0" y1="242.2" x2="345.0" y2="242.2" stroke="#059669" stroke-width="1.2" stroke-dasharray="4,3"/>
+<text x="341.0" y="238.2" font-size="8.4" font-weight="normal" fill="#059669" text-anchor="end">M2 Pro L1D (128 KB)</text>
+<line x1="65.0" y1="120.7" x2="345.0" y2="120.7" stroke="#D97706" stroke-width="1.2" stroke-dasharray="4,3"/>
+<text x="71.0" y="116.7" font-size="8.4" font-weight="normal" fill="#D97706" text-anchor="start">M2 Pro L2 (16 MB)</text>
+<line x1="83.0" y1="306.0" x2="83.0" y2="310.0" stroke="#334155" stroke-width="1.0"/>
+<text x="83.0" y="322.0" font-size="9.2" font-weight="normal" fill="#334155" text-anchor="middle">128</text>
+<line x1="131.8" y1="306.0" x2="131.8" y2="310.0" stroke="#334155" stroke-width="1.0"/>
+<text x="131.8" y="322.0" font-size="9.2" font-weight="normal" fill="#334155" text-anchor="middle">256</text>
+<line x1="180.6" y1="306.0" x2="180.6" y2="310.0" stroke="#334155" stroke-width="1.0"/>
+<text x="180.6" y="322.0" font-size="9.2" font-weight="normal" fill="#334155" text-anchor="middle">512</text>
+<line x1="229.4" y1="306.0" x2="229.4" y2="310.0" stroke="#334155" stroke-width="1.0"/>
+<text x="229.4" y="322.0" font-size="9.2" font-weight="normal" fill="#334155" text-anchor="middle">1024</text>
+<line x1="278.2" y1="306.0" x2="278.2" y2="310.0" stroke="#334155" stroke-width="1.0"/>
+<text x="278.2" y="322.0" font-size="9.2" font-weight="normal" fill="#334155" text-anchor="middle">2048</text>
+<line x1="327.0" y1="306.0" x2="327.0" y2="310.0" stroke="#334155" stroke-width="1.0"/>
+<text x="327.0" y="322.0" font-size="9.2" font-weight="normal" fill="#334155" text-anchor="middle">4096</text>
+<polyline fill="none" stroke="#DC2626" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="83.0,259.5 131.8,224.8 180.6,190.1 229.4,155.4 278.2,120.7 327.0,85.9"/>
+<polyline fill="none" stroke="#1D4ED8" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="83.0,258.9 131.8,258.7 180.6,258.4 229.4,257.6 278.2,256.2 327.0,253.6"/>
+<circle cx="83.0" cy="259.5" r="3.6" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="131.8" cy="224.8" r="3.6" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="180.6" cy="190.1" r="3.6" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="229.4" cy="155.4" r="3.6" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="278.2" cy="120.7" r="3.6" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="327.0" cy="85.9" r="3.6" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="83.0" cy="258.9" r="3.6" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="131.8" cy="258.7" r="3.6" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="180.6" cy="258.4" r="3.6" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="229.4" cy="257.6" r="3.6" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="278.2" cy="256.2" r="3.6" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="327.0" cy="253.6" r="3.6" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="1.2"/>
+<line x1="321.0" y1="93.9" x2="321.0" y2="245.6" stroke="#334155" stroke-width="1.1" stroke-dasharray="2,2"/>
+<text x="317.0" y="169.8" font-size="9.4" font-weight="bold" fill="#1D4ED8" text-anchor="end">809x lower</text>
+<text x="205.0" y="340.0" font-size="10.2" font-weight="bold" fill="#0F172A" text-anchor="middle">Sequence Length N</text>
+<rect x="73.0" y="66.0" width="168.0" height="38.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.8" rx="4" fill-opacity="0.94"/>
+<line x1="80.0" y1="78.0" x2="98.0" y2="78.0" stroke="#DC2626" stroke-width="2.4"/>
+<text x="103.0" y="81.5" font-size="8.8" font-weight="normal" fill="#0F172A" text-anchor="start">Naive O(N^2) Scratch</text>
+<line x1="80.0" y1="93.0" x2="98.0" y2="93.0" stroke="#1D4ED8" stroke-width="2.4"/>
+<text x="103.0" y="96.5" font-size="8.8" font-weight="normal" fill="#0F172A" text-anchor="start">Flash-2 O(N) Tiled (Br=128)</text>
+<text x="555.0" y="46.0" font-size="11.2" font-weight="bold" fill="#0F172A" text-anchor="middle">(b) Throughput &amp; L2-Spill Roofline</text>
+<rect x="415.0" y="58.0" width="280.0" height="248.0" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
+<line x1="415.0" y1="306.0" x2="695.0" y2="306.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="409.0" y="309.5" font-size="9.2" font-weight="normal" fill="#334155" text-anchor="end">0</text>
+<line x1="415.0" y1="240.7" x2="695.0" y2="240.7" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="409.0" y="244.2" font-size="9.2" font-weight="normal" fill="#334155" text-anchor="end">10</text>
+<line x1="415.0" y1="175.5" x2="695.0" y2="175.5" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="409.0" y="179.0" font-size="9.2" font-weight="normal" fill="#334155" text-anchor="end">20</text>
+<line x1="415.0" y1="110.2" x2="695.0" y2="110.2" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="409.0" y="113.7" font-size="9.2" font-weight="normal" fill="#334155" text-anchor="end">30</text>
+<line x1="415.0" y1="77.6" x2="695.0" y2="77.6" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="409.0" y="81.1" font-size="9.2" font-weight="normal" fill="#334155" text-anchor="end">35</text>
+<text x="381.0" y="182.0" font-size="9.8" font-weight="bold" fill="#0F172A" text-anchor="middle" transform="rotate(-90 381.0 182.0)">Sustained GFLOP/s</text>
+<line x1="433.0" y1="306.0" x2="433.0" y2="310.0" stroke="#334155" stroke-width="1.0"/>
+<text x="433.0" y="322.0" font-size="9.2" font-weight="normal" fill="#334155" text-anchor="middle">128</text>
+<line x1="481.8" y1="306.0" x2="481.8" y2="310.0" stroke="#334155" stroke-width="1.0"/>
+<text x="481.8" y="322.0" font-size="9.2" font-weight="normal" fill="#334155" text-anchor="middle">256</text>
+<line x1="530.6" y1="306.0" x2="530.6" y2="310.0" stroke="#334155" stroke-width="1.0"/>
+<text x="530.6" y="322.0" font-size="9.2" font-weight="normal" fill="#334155" text-anchor="middle">512</text>
+<line x1="579.4" y1="306.0" x2="579.4" y2="310.0" stroke="#334155" stroke-width="1.0"/>
+<text x="579.4" y="322.0" font-size="9.2" font-weight="normal" fill="#334155" text-anchor="middle">1024</text>
+<line x1="628.2" y1="306.0" x2="628.2" y2="310.0" stroke="#334155" stroke-width="1.0"/>
+<text x="628.2" y="322.0" font-size="9.2" font-weight="normal" fill="#334155" text-anchor="middle">2048</text>
+<line x1="677.0" y1="306.0" x2="677.0" y2="310.0" stroke="#334155" stroke-width="1.0"/>
+<text x="677.0" y="322.0" font-size="9.2" font-weight="normal" fill="#334155" text-anchor="middle">4096</text>
+<line x1="579.4" y1="58.0" x2="579.4" y2="306.0" stroke="#D97706" stroke-width="1.1" stroke-dasharray="3,3"/>
+<text x="583.4" y="72.0" font-size="8.4" font-weight="bold" fill="#D97706" text-anchor="start">S spills cache</text>
+<polyline fill="none" stroke="#DC2626" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="433.0,208.6 481.8,158.0 530.6,129.3 579.4,166.4 628.2,163.1 677.0,168.2"/>
+<polyline fill="none" stroke="#1D4ED8" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="433.0,196.9 481.8,139.1 530.6,98.3 579.4,97.6 628.2,96.0 677.0,97.5"/>
+<circle cx="433.0" cy="208.6" r="3.6" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="481.8" cy="158.0" r="3.6" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="530.6" cy="129.3" r="3.6" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="579.4" cy="166.4" r="3.6" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="628.2" cy="163.1" r="3.6" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="677.0" cy="168.2" r="3.6" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="433.0" cy="196.9" r="3.6" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="481.8" cy="139.1" r="3.6" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="530.6" cy="98.3" r="3.6" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="579.4" cy="97.6" r="3.6" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="628.2" cy="96.0" r="3.6" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="677.0" cy="97.5" r="3.6" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="673.0" y="87.5" font-size="9.4" font-weight="bold" fill="#1D4ED8" text-anchor="end">1.51x faster</text>
+<text x="673.0" y="183.2" font-size="8.8" font-weight="bold" fill="#059669" text-anchor="end">3.94x less DRAM I/O</text>
+<text x="555.0" y="340.0" font-size="10.2" font-weight="bold" fill="#0F172A" text-anchor="middle">Sequence Length N</text>
+<text x="910.0" y="46.0" font-size="11.2" font-weight="bold" fill="#0F172A" text-anchor="middle">(c) Output Error vs. FP64 Oracle (N=1024)</text>
+<rect x="765.0" y="58.0" width="290.0" height="248.0" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
+<line x1="765.0" y1="306.0" x2="1055.0" y2="306.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="759.0" y="309.5" font-size="8.6" font-weight="normal" fill="#334155" text-anchor="end">1e-7</text>
+<line x1="765.0" y1="270.6" x2="1055.0" y2="270.6" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="759.0" y="274.1" font-size="8.6" font-weight="normal" fill="#334155" text-anchor="end">1e-6</text>
+<line x1="765.0" y1="235.1" x2="1055.0" y2="235.1" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="759.0" y="238.6" font-size="8.6" font-weight="normal" fill="#334155" text-anchor="end">1e-5</text>
+<line x1="765.0" y1="199.7" x2="1055.0" y2="199.7" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="759.0" y="203.2" font-size="8.6" font-weight="normal" fill="#334155" text-anchor="end">1e-4</text>
+<line x1="765.0" y1="164.3" x2="1055.0" y2="164.3" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="759.0" y="167.8" font-size="8.6" font-weight="normal" fill="#334155" text-anchor="end">1e-3</text>
+<line x1="765.0" y1="128.9" x2="1055.0" y2="128.9" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="759.0" y="132.4" font-size="8.6" font-weight="normal" fill="#334155" text-anchor="end">1e-2</text>
+<line x1="765.0" y1="93.4" x2="1055.0" y2="93.4" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="759.0" y="96.9" font-size="8.6" font-weight="normal" fill="#334155" text-anchor="end">1e-1</text>
+<line x1="765.0" y1="58.0" x2="1055.0" y2="58.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="759.0" y="61.5" font-size="8.6" font-weight="normal" fill="#334155" text-anchor="end">1e0</text>
+<text x="727.0" y="182.0" font-size="9.8" font-weight="bold" fill="#0F172A" text-anchor="middle" transform="rotate(-90 727.0 182.0)">Error Magnitude (Log)</text>
+<rect x="782.0" y="259.7" width="22.0" height="46.3" fill="#1D4ED8" stroke="none" stroke-width="1.0" rx="2" fill-opacity="0.9"/>
+<rect x="806.0" y="277.4" width="22.0" height="28.6" fill="#1D4ED8" stroke="#1D4ED8" stroke-width="1.0" rx="2" fill-opacity="0.42"/>
+<text x="793.0" y="255.7" font-size="7.8" font-weight="bold" fill="#1D4ED8" text-anchor="middle">2.0e-6</text>
+<text x="805.0" y="320.0" font-size="8.6" font-weight="bold" fill="#334155" text-anchor="middle">FP32</text>
+<text x="805.0" y="331.0" font-size="8.6" font-weight="normal" fill="#64748B" text-anchor="middle">Fused</text>
+<rect x="850.0" y="124.8" width="22.0" height="181.2" fill="#059669" stroke="none" stroke-width="1.0" rx="2" fill-opacity="0.9"/>
+<rect x="874.0" y="139.0" width="22.0" height="167.0" fill="#059669" stroke="#059669" stroke-width="1.0" rx="2" fill-opacity="0.42"/>
+<text x="861.0" y="120.8" font-size="7.8" font-weight="bold" fill="#059669" text-anchor="middle">1.3e-2</text>
+<text x="873.0" y="320.0" font-size="8.6" font-weight="bold" fill="#334155" text-anchor="middle">BF16 I/O</text>
+<text x="873.0" y="331.0" font-size="8.6" font-weight="normal" fill="#64748B" text-anchor="middle">FP32 Acc</text>
+<rect x="918.0" y="115.7" width="22.0" height="190.3" fill="#D97706" stroke="none" stroke-width="1.0" rx="2" fill-opacity="0.9"/>
+<rect x="942.0" y="134.8" width="22.0" height="171.2" fill="#D97706" stroke="#D97706" stroke-width="1.0" rx="2" fill-opacity="0.42"/>
+<text x="929.0" y="111.7" font-size="7.8" font-weight="bold" fill="#D97706" text-anchor="middle">2.4e-2</text>
+<text x="941.0" y="320.0" font-size="8.6" font-weight="bold" fill="#334155" text-anchor="middle">FP16 I/O</text>
+<text x="941.0" y="331.0" font-size="8.6" font-weight="normal" fill="#64748B" text-anchor="middle">FP16 Acc</text>
+<rect x="986.0" y="87.9" width="22.0" height="218.1" fill="#DC2626" stroke="none" stroke-width="1.0" rx="2" fill-opacity="0.9"/>
+<rect x="1010.0" y="104.2" width="22.0" height="201.8" fill="#DC2626" stroke="#DC2626" stroke-width="1.0" rx="2" fill-opacity="0.42"/>
+<text x="997.0" y="83.9" font-size="7.8" font-weight="bold" fill="#DC2626" text-anchor="middle">1.4e-1</text>
+<text x="1009.0" y="320.0" font-size="8.6" font-weight="bold" fill="#334155" text-anchor="middle">BF16 I/O</text>
+<text x="1009.0" y="331.0" font-size="8.6" font-weight="normal" fill="#64748B" text-anchor="middle">BF16 Acc</text>
+<rect x="773.0" y="66.0" width="134.0" height="34.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.8" rx="4" fill-opacity="0.94"/>
+<rect x="779.0" y="73.0" width="10.0" height="8.0" fill="#334155" stroke="none" stroke-width="1.0" fill-opacity="0.9"/>
+<text x="793.0" y="80.0" font-size="8.4" font-weight="normal" fill="#0F172A" text-anchor="start">Max Abs Error</text>
+<rect x="779.0" y="86.0" width="10.0" height="8.0" fill="#334155" stroke="#334155" stroke-width="0.8" fill-opacity="0.4"/>
+<text x="793.0" y="93.0" font-size="8.4" font-weight="normal" fill="#0F172A" text-anchor="start">Relative L2 Error</text>
+<text x="540.0" y="375.0" font-size="8.8" font-weight="normal" fill="#64748B" text-anchor="middle">Exact FP64 oracle QC passed (max |O_flash - O_fp64| = 5.22e-07 at N=256). Solid/light bars in (c): Max Abs / Rel L2 error.</text>
+</svg>
