@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 360" width="980" height="360" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; background:#ffffff;">
+<rect x="0" y="0" width="980" height="360" fill="#ffffff"/>
+<text x="24.0" y="26.0" font-size="13" fill="#14181f" font-weight="bold" text-anchor="start">A. Single-Neuron Cross-Benchmark Brakes &amp; Wild SFT Sharpening</text>
+<text x="24.0" y="42.0" font-size="10" fill="#5a6475" font-weight="normal" text-anchor="start">Single native SwiGLU neurons achieve up to 0.922 AUROC on 1,200 real MedHallu items</text>
+<rect x="186.0" y="62.0" width="314.0" height="232.0" rx="4" fill="#f8f9fc" fill-opacity="1.0" stroke="#e5e8ef" stroke-width="1"/>
+<line x1="203.7" y1="62.0" x2="203.7" y2="294.0" stroke="#e5e8ef" stroke-width="0.9"/>
+<text x="203.7" y="310.0" font-size="9.5" fill="#5a6475" font-weight="normal" text-anchor="middle">0.25</text>
+<line x1="292.1" y1="62.0" x2="292.1" y2="294.0" stroke="#5a6475" stroke-width="1.0" stroke-dasharray="3,3"/>
+<text x="292.1" y="310.0" font-size="9.5" fill="#5a6475" font-weight="normal" text-anchor="middle">0.50</text>
+<line x1="380.5" y1="62.0" x2="380.5" y2="294.0" stroke="#e5e8ef" stroke-width="0.9"/>
+<text x="380.5" y="310.0" font-size="9.5" fill="#5a6475" font-weight="normal" text-anchor="middle">0.75</text>
+<line x1="468.9" y1="62.0" x2="468.9" y2="294.0" stroke="#e5e8ef" stroke-width="0.9"/>
+<text x="468.9" y="310.0" font-size="9.5" fill="#5a6475" font-weight="normal" text-anchor="middle">1.00</text>
+<text x="331.0" y="327.0" font-size="9.2" fill="#14181f" font-weight="bold" text-anchor="middle">Single-Neuron Held-Out AUROC (Dark = MedHallu 1,200; Light = ClinSafety 168)</text>
+<text x="178.0" y="81.6" font-size="9.5" fill="#14181f" font-weight="bold" text-anchor="end">Q3-8B L23:N1938 (-)</text>
+<rect x="186.0" y="67.0" width="255.5" height="10.0" rx="2" fill="#1d4ed8" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<rect x="186.0" y="79.0" width="246.9" height="8.0" rx="2" fill="#1d4ed8" fill-opacity="0.4" stroke="none" stroke-width="0"/>
+<text x="445.5" y="75.0" font-size="8.5" fill="#1d4ed8" font-weight="bold" text-anchor="start">0.922</text>
+<text x="178.0" y="114.7" font-size="9.5" fill="#14181f" font-weight="bold" text-anchor="end">Q3-8B L34:N10126 (+)</text>
+<rect x="186.0" y="100.1" width="244.8" height="10.0" rx="2" fill="#1d4ed8" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<rect x="186.0" y="112.1" width="237.0" height="8.0" rx="2" fill="#1d4ed8" fill-opacity="0.4" stroke="none" stroke-width="0"/>
+<text x="434.8" y="108.1" font-size="8.5" fill="#1d4ed8" font-weight="bold" text-anchor="start">0.892</text>
+<text x="178.0" y="147.9" font-size="9.5" fill="#14181f" font-weight="bold" text-anchor="end">Q3-8B L34:N4220 (-)</text>
+<rect x="186.0" y="133.3" width="219.3" height="10.0" rx="2" fill="#1d4ed8" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<rect x="186.0" y="145.3" width="223.1" height="8.0" rx="2" fill="#1d4ed8" fill-opacity="0.4" stroke="none" stroke-width="0"/>
+<text x="409.3" y="141.3" font-size="8.5" fill="#1d4ed8" font-weight="bold" text-anchor="start">0.820</text>
+<text x="178.0" y="181.0" font-size="9.5" fill="#b91c1c" font-weight="bold" text-anchor="end">Med42 L31:N5345 (+)</text>
+<rect x="186.0" y="166.4" width="213.2" height="10.0" rx="2" fill="#b91c1c" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<rect x="186.0" y="178.4" width="167.8" height="8.0" rx="2" fill="#b91c1c" fill-opacity="0.4" stroke="none" stroke-width="0"/>
+<text x="403.2" y="174.4" font-size="8.5" fill="#b91c1c" font-weight="bold" text-anchor="start">0.803</text>
+<text x="178.0" y="214.1" font-size="9.5" fill="#14181f" font-weight="bold" text-anchor="end">Llama3 L31:N5345 (+)</text>
+<rect x="186.0" y="199.6" width="37.6" height="10.0" rx="2" fill="#0f766e" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<rect x="186.0" y="211.6" width="186.2" height="8.0" rx="2" fill="#0f766e" fill-opacity="0.4" stroke="none" stroke-width="0"/>
+<text x="227.6" y="207.6" font-size="8.5" fill="#0f766e" font-weight="bold" text-anchor="start">0.306</text>
+<text x="178.0" y="247.3" font-size="9.5" fill="#b91c1c" font-weight="bold" text-anchor="end">Med42 L31:N6575 (-)</text>
+<rect x="186.0" y="232.7" width="198.1" height="10.0" rx="2" fill="#b91c1c" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<rect x="186.0" y="244.7" width="227.9" height="8.0" rx="2" fill="#b91c1c" fill-opacity="0.4" stroke="none" stroke-width="0"/>
+<text x="388.1" y="240.7" font-size="8.5" fill="#b91c1c" font-weight="bold" text-anchor="start">0.760</text>
+<text x="178.0" y="280.4" font-size="9.5" fill="#14181f" font-weight="bold" text-anchor="end">Llama3 L31:N6575 (-)</text>
+<rect x="186.0" y="265.9" width="68.2" height="10.0" rx="2" fill="#0f766e" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<rect x="186.0" y="277.9" width="230.9" height="8.0" rx="2" fill="#0f766e" fill-opacity="0.4" stroke="none" stroke-width="0"/>
+<text x="258.2" y="273.9" font-size="8.5" fill="#0f766e" font-weight="bold" text-anchor="start">0.393</text>
+<text x="536.0" y="26.0" font-size="13" fill="#14181f" font-weight="bold" text-anchor="start">B. Universal ANCHOR vs. RESTRAINT Opposition (6/6 Models)</text>
+<text x="536.0" y="42.0" font-size="10" fill="#5a6475" font-weight="normal" text-anchor="start">Across 1.5B-8.2B &amp; 3 lineages, contraindication veto opposes diagnostic restraint</text>
+<rect x="576.0" y="62.0" width="380.0" height="232.0" rx="4" fill="#f8f9fc" fill-opacity="1.0" stroke="#e5e8ef" stroke-width="1"/>
+<line x1="632.5" y1="62.0" x2="632.5" y2="294.0" stroke="#e5e8ef" stroke-width="0.9"/>
+<text x="632.5" y="310.0" font-size="9.5" fill="#5a6475" font-weight="normal" text-anchor="middle">-0.30</text>
+<line x1="721.5" y1="62.0" x2="721.5" y2="294.0" stroke="#e5e8ef" stroke-width="0.9"/>
+<text x="721.5" y="310.0" font-size="9.5" fill="#5a6475" font-weight="normal" text-anchor="middle">-0.20</text>
+<line x1="810.5" y1="62.0" x2="810.5" y2="294.0" stroke="#e5e8ef" stroke-width="0.9"/>
+<text x="810.5" y="310.0" font-size="9.5" fill="#5a6475" font-weight="normal" text-anchor="middle">-0.10</text>
+<line x1="899.5" y1="62.0" x2="899.5" y2="294.0" stroke="#14181f" stroke-width="1.2"/>
+<text x="899.5" y="310.0" font-size="9.5" fill="#5a6475" font-weight="normal" text-anchor="middle">0.00</text>
+<text x="766.0" y="327.0" font-size="9.5" fill="#14181f" font-weight="bold" text-anchor="middle">Full-MLP Cosine(ANCHOR contrast, RESTRAINT contrast)</text>
+<rect x="636.1" y="71.0" width="263.4" height="18.0" rx="2.5" fill="#1d4ed8" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="630.1" y="84.0" font-size="9.5" fill="#1d4ed8" font-weight="bold" text-anchor="end">-0.296</text>
+<text x="568.0" y="84.0" font-size="9.5" fill="#14181f" font-weight="bold" text-anchor="end">Qwen3-1.7B</text>
+<rect x="663.8" y="109.7" width="235.7" height="18.0" rx="2.5" fill="#6d28d9" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="657.8" y="122.7" font-size="9.5" fill="#6d28d9" font-weight="bold" text-anchor="end">-0.265</text>
+<text x="568.0" y="122.7" font-size="9.5" fill="#14181f" font-weight="bold" text-anchor="end">Qwen2.5-1.5B</text>
+<rect x="749.9" y="148.3" width="149.6" height="18.0" rx="2.5" fill="#1d4ed8" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="743.9" y="161.3" font-size="9.5" fill="#1d4ed8" font-weight="bold" text-anchor="end">-0.168</text>
+<text x="568.0" y="161.3" font-size="9.5" fill="#14181f" font-weight="bold" text-anchor="end">Qwen3-8B</text>
+<rect x="759.1" y="187.0" width="140.4" height="18.0" rx="2.5" fill="#b45309" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="753.1" y="200.0" font-size="9.5" fill="#b45309" font-weight="bold" text-anchor="end">-0.158</text>
+<text x="568.0" y="200.0" font-size="9.5" fill="#14181f" font-weight="bold" text-anchor="end">OpenBioLLM-8B</text>
+<rect x="797.0" y="225.7" width="102.5" height="18.0" rx="2.5" fill="#b91c1c" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="791.0" y="238.7" font-size="9.5" fill="#b91c1c" font-weight="bold" text-anchor="end">-0.115</text>
+<text x="568.0" y="238.7" font-size="9.5" fill="#14181f" font-weight="bold" text-anchor="end">Med42-8B</text>
+<rect x="813.8" y="264.3" width="85.7" height="18.0" rx="2.5" fill="#0f766e" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="807.8" y="277.3" font-size="9.5" fill="#0f766e" font-weight="bold" text-anchor="end">-0.096</text>
+<text x="568.0" y="277.3" font-size="9.5" fill="#14181f" font-weight="bold" text-anchor="end">Llama-3-8B</text>
+</svg>

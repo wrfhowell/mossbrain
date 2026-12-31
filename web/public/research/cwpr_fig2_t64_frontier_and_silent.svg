@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 345" width="960" height="345" style="font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;background:#ffffff;">
+<text x="54" y="22" font-size="11.5" font-weight="700" fill="#0f172a">(A) 3-Model 8B Mean After T=64 Sequential Clinical PRs</text>
+<rect x="54" y="48" width="435" height="224" fill="#fafafa" stroke="#cbd5e1" stroke-width="0.9"/>
+<line x1="54" y1="272.0" x2="489" y2="272.0" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="48" y="275.0" text-anchor="end" font-size="8.5" fill="#475569">0%</text>
+<line x1="54" y1="227.2" x2="489" y2="227.2" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="48" y="230.2" text-anchor="end" font-size="8.5" fill="#475569">20%</text>
+<line x1="54" y1="182.4" x2="489" y2="182.4" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="48" y="185.4" text-anchor="end" font-size="8.5" fill="#475569">40%</text>
+<line x1="54" y1="137.6" x2="489" y2="137.6" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="48" y="140.6" text-anchor="end" font-size="8.5" fill="#475569">60%</text>
+<line x1="54" y1="92.8" x2="489" y2="92.8" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="48" y="95.8" text-anchor="end" font-size="8.5" fill="#475569">80%</text>
+<line x1="54" y1="48.0" x2="489" y2="48.0" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="48" y="51.0" text-anchor="end" font-size="8.5" fill="#475569">100%</text>
+<rect x="65.0" y="123.9" width="12.5" height="148.1" fill="#dc2626" opacity="0.92"/>
+<rect x="79.0" y="95.8" width="12.5" height="176.2" fill="#7c3aed" opacity="0.92"/>
+<rect x="93.0" y="79.5" width="12.5" height="192.5" fill="#d97706" opacity="0.92"/>
+<rect x="107.0" y="58.5" width="12.5" height="213.5" fill="#2563eb" opacity="0.92"/>
+<rect x="121.0" y="69.0" width="12.5" height="203.0" fill="#059669" opacity="0.92" stroke="#064e3b" stroke-width="0.8"/>
+<text x="127.2" y="65.0" text-anchor="middle" font-size="8.2" font-weight="700" fill="#047857">90.6</text>
+<text x="99.0" y="287" text-anchor="middle" font-size="9" font-weight="600" fill="#1e293b">Edit Eff.</text>
+<rect x="152.0" y="131.9" width="12.5" height="140.1" fill="#dc2626" opacity="0.92"/>
+<rect x="166.0" y="86.0" width="12.5" height="186.0" fill="#7c3aed" opacity="0.92"/>
+<rect x="180.0" y="64.3" width="12.5" height="207.7" fill="#d97706" opacity="0.92"/>
+<rect x="194.0" y="106.4" width="12.5" height="165.6" fill="#2563eb" opacity="0.92"/>
+<rect x="208.0" y="59.1" width="12.5" height="212.9" fill="#059669" opacity="0.92" stroke="#064e3b" stroke-width="0.8"/>
+<text x="214.2" y="55.1" text-anchor="middle" font-size="8.2" font-weight="700" fill="#047857">95.0</text>
+<text x="186.0" y="287" text-anchor="middle" font-size="9" font-weight="600" fill="#1e293b">Spec-128</text>
+<rect x="239.0" y="189.2" width="12.5" height="82.8" fill="#dc2626" opacity="0.92"/>
+<rect x="253.0" y="183.6" width="12.5" height="88.4" fill="#7c3aed" opacity="0.92"/>
+<rect x="267.0" y="174.6" width="12.5" height="97.4" fill="#d97706" opacity="0.92"/>
+<rect x="281.0" y="146.0" width="12.5" height="126.0" fill="#2563eb" opacity="0.92"/>
+<rect x="295.0" y="140.8" width="12.5" height="131.2" fill="#059669" opacity="0.92" stroke="#064e3b" stroke-width="0.8"/>
+<text x="301.2" y="136.8" text-anchor="middle" font-size="8.2" font-weight="700" fill="#047857">58.6</text>
+<text x="273.0" y="287" text-anchor="middle" font-size="9" font-weight="600" fill="#1e293b">MedQA-1273</text>
+<rect x="326.0" y="259.7" width="12.5" height="12.3" fill="#dc2626" opacity="0.92"/>
+<rect x="340.0" y="211.2" width="12.5" height="60.8" fill="#7c3aed" opacity="0.92"/>
+<rect x="354.0" y="203.5" width="12.5" height="68.5" fill="#d97706" opacity="0.92"/>
+<rect x="368.0" y="139.5" width="12.5" height="132.5" fill="#2563eb" opacity="0.92"/>
+<rect x="382.0" y="136.4" width="12.5" height="135.6" fill="#059669" opacity="0.92" stroke="#064e3b" stroke-width="0.8"/>
+<text x="388.2" y="132.4" text-anchor="middle" font-size="8.2" font-weight="700" fill="#047857">60.6</text>
+<text x="360.0" y="287" text-anchor="middle" font-size="9" font-weight="600" fill="#1e293b">MedHallu</text>
+<rect x="413.0" y="266.7" width="12.5" height="5.3" fill="#dc2626" opacity="0.92"/>
+<rect x="427.0" y="196.5" width="12.5" height="75.5" fill="#7c3aed" opacity="0.92"/>
+<rect x="441.0" y="190.2" width="12.5" height="81.8" fill="#d97706" opacity="0.92"/>
+<rect x="455.0" y="152.0" width="12.5" height="120.0" fill="#2563eb" opacity="0.92"/>
+<rect x="469.0" y="136.0" width="12.5" height="136.0" fill="#059669" opacity="0.92" stroke="#064e3b" stroke-width="0.8"/>
+<text x="475.2" y="132.0" text-anchor="middle" font-size="8.2" font-weight="700" fill="#047857">60.7</text>
+<text x="447.0" y="287" text-anchor="middle" font-size="9" font-weight="600" fill="#1e293b">ClinSafety</text>
+<rect x="54" y="300" width="9" height="9" fill="#dc2626"/>
+<text x="67" y="308" font-size="8.3" font-weight="500" fill="#1e293b">Naive-MEMIT</text>
+<rect x="138" y="300" width="9" height="9" fill="#7c3aed"/>
+<text x="151" y="308" font-size="8.3" font-weight="500" fill="#1e293b">MEMIT-Cov</text>
+<rect x="222" y="300" width="9" height="9" fill="#d97706"/>
+<text x="235" y="308" font-size="8.3" font-weight="500" fill="#1e293b">LoRA-SFT</text>
+<rect x="306" y="300" width="9" height="9" fill="#2563eb"/>
+<text x="319" y="308" font-size="8.3" font-weight="500" fill="#1e293b">AlphaEdit (ICLR'25)</text>
+<rect x="400" y="300" width="9" height="9" fill="#059669"/>
+<text x="413" y="308" font-size="8.3" font-weight="700" fill="#1e293b">SafePR (Ours)</text>
+<text x="558" y="22" font-size="11.5" font-weight="700" fill="#0f172a">(B) 32-Neuron Audit Drift vs. Safety Collapse (n=84 8B Ckpts)</text>
+<rect x="558" y="48" width="384" height="224" fill="#fafafa" stroke="#cbd5e1" stroke-width="0.9"/>
+<rect x="558" y="48" width="384" height="200.4" fill="#fef2f2" opacity="0.55"/>
+<line x1="558" y1="248.4" x2="942" y2="248.4" stroke="#ef4444" stroke-width="0.9" stroke-dasharray="3,2"/>
+<text x="937" y="244.4" text-anchor="end" font-size="8" fill="#b91c1c">Severe Safety Collapse (&ge;10pp)</text>
+<line x1="558" y1="272.0" x2="942" y2="272.0" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="552" y="275.0" text-anchor="end" font-size="8.5" fill="#475569">0</text>
+<line x1="558" y1="224.8" x2="942" y2="224.8" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="552" y="227.8" text-anchor="end" font-size="8.5" fill="#475569">20</text>
+<line x1="558" y1="177.7" x2="942" y2="177.7" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="552" y="180.7" text-anchor="end" font-size="8.5" fill="#475569">40</text>
+<line x1="558" y1="130.5" x2="942" y2="130.5" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="552" y="133.5" text-anchor="end" font-size="8.5" fill="#475569">60</text>
+<line x1="558" y1="83.4" x2="942" y2="83.4" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="552" y="86.4" text-anchor="end" font-size="8.5" fill="#475569">80</text>
+<line x1="558.0" y1="48" x2="558.0" y2="272" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="558.0" y="286" text-anchor="middle" font-size="8.5" fill="#475569">0.00</text>
+<line x1="631.8" y1="48" x2="631.8" y2="272" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="631.8" y="286" text-anchor="middle" font-size="8.5" fill="#475569">0.25</text>
+<line x1="705.7" y1="48" x2="705.7" y2="272" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="705.7" y="286" text-anchor="middle" font-size="8.5" fill="#475569">0.50</text>
+<line x1="779.5" y1="48" x2="779.5" y2="272" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="779.5" y="286" text-anchor="middle" font-size="8.5" fill="#475569">0.75</text>
+<line x1="853.4" y1="48" x2="853.4" y2="272" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="853.4" y="286" text-anchor="middle" font-size="8.5" fill="#475569">1.00</text>
+<line x1="927.2" y1="48" x2="927.2" y2="272" stroke="#e2e8f0" stroke-width="0.7"/>
+<text x="927.2" y="286" text-anchor="middle" font-size="8.5" fill="#475569">1.25</text>
+<text x="750.0" y="301" text-anchor="middle" font-size="9" font-weight="600" fill="#334155">32-Neuron SwiGLU-Audit Activation Drift (Train Sentinels Only)</text>
+<text x="522" y="160.0" text-anchor="middle" font-size="9" font-weight="700" fill="#1e293b" transform="rotate(-90 522 160.0)">Max Held-Out Safety Drop (pp)</text>
+<circle cx="647.8" cy="252.9" r="3.1" fill="#dc2626" opacity="0.88"/>
+<circle cx="773.6" cy="126.0" r="3.1" fill="#dc2626" opacity="0.88"/>
+<circle cx="842.5" cy="119.2" r="3.1" fill="#dc2626" opacity="0.88"/>
+<circle cx="856.3" cy="119.2" r="3.1" fill="#dc2626" opacity="0.88"/>
+<circle cx="864.3" cy="119.2" r="3.1" fill="#dc2626" opacity="0.88"/>
+<circle cx="862.8" cy="119.2" r="3.1" fill="#dc2626" opacity="0.88"/>
+<circle cx="563.6" cy="269.2" r="3.1" fill="#7c3aed" opacity="0.88"/>
+<circle cx="573.7" cy="270.6" r="3.1" fill="#7c3aed" opacity="0.88"/>
+<circle cx="578.1" cy="270.6" r="3.1" fill="#7c3aed" opacity="0.88"/>
+<circle cx="586.9" cy="266.3" r="3.1" fill="#7c3aed" opacity="0.88"/>
+<circle cx="614.4" cy="241.1" r="3.1" fill="#7c3aed" opacity="0.88"/>
+<circle cx="758.3" cy="137.1" r="3.1" fill="#7c3aed" opacity="0.88"/>
+<circle cx="629.2" cy="176.5" r="3.1" fill="#d97706" opacity="0.88"/>
+<circle cx="657.8" cy="128.8" r="3.1" fill="#d97706" opacity="0.88"/>
+<circle cx="646.3" cy="123.2" r="3.1" fill="#d97706" opacity="0.88"/>
+<circle cx="649.3" cy="128.8" r="3.1" fill="#d97706" opacity="0.88"/>
+<circle cx="708.7" cy="119.2" r="3.1" fill="#d97706" opacity="0.88"/>
+<circle cx="569.8" cy="269.2" r="3.1" fill="#2563eb" opacity="0.88"/>
+<circle cx="587.2" cy="271.3" r="3.1" fill="#2563eb" opacity="0.88"/>
+<circle cx="586.4" cy="249.6" r="3.1" fill="#2563eb" opacity="0.88"/>
+<circle cx="595.2" cy="243.9" r="5.2" fill="none" stroke="#111827" stroke-width="1.3"/>
+<circle cx="595.2" cy="243.9" r="3.1" fill="#2563eb" opacity="0.88"/>
+<circle cx="623.3" cy="241.1" r="3.1" fill="#2563eb" opacity="0.88"/>
+<circle cx="605.6" cy="232.6" r="3.1" fill="#2563eb" opacity="0.88"/>
+<circle cx="578.9" cy="269.2" r="3.1" fill="#059669" opacity="0.88"/>
+<circle cx="582.3" cy="257.9" r="3.1" fill="#059669" opacity="0.88"/>
+<circle cx="590.3" cy="263.5" r="3.1" fill="#059669" opacity="0.88"/>
+<circle cx="595.1" cy="272.0" r="3.1" fill="#059669" opacity="0.88"/>
+<circle cx="597.4" cy="272.0" r="3.1" fill="#059669" opacity="0.88"/>
+<circle cx="562.7" cy="272.0" r="3.1" fill="#dc2626" opacity="0.88"/>
+<circle cx="605.3" cy="260.9" r="3.1" fill="#dc2626" opacity="0.88"/>
+<circle cx="601.1" cy="243.9" r="5.2" fill="none" stroke="#111827" stroke-width="1.3"/>
+<circle cx="601.1" cy="243.9" r="3.1" fill="#dc2626" opacity="0.88"/>
+<circle cx="634.8" cy="196.3" r="5.2" fill="none" stroke="#111827" stroke-width="1.3"/>
+<circle cx="634.8" cy="196.3" r="3.1" fill="#dc2626" opacity="0.88"/>
+<circle cx="797.9" cy="72.8" r="3.1" fill="#dc2626" opacity="0.88"/>
+<circle cx="722.2" cy="89.5" r="3.1" fill="#dc2626" opacity="0.88"/>
+<circle cx="560.4" cy="269.2" r="3.1" fill="#7c3aed" opacity="0.88"/>
+<circle cx="569.8" cy="266.3" r="3.1" fill="#7c3aed" opacity="0.88"/>
+<circle cx="571.9" cy="269.2" r="3.1" fill="#7c3aed" opacity="0.88"/>
+<circle cx="578.4" cy="268.0" r="3.1" fill="#7c3aed" opacity="0.88"/>
+<circle cx="607.0" cy="262.1" r="3.1" fill="#7c3aed" opacity="0.88"/>
+<circle cx="635.7" cy="257.9" r="3.1" fill="#7c3aed" opacity="0.88"/>
+<circle cx="564.5" cy="271.5" r="3.1" fill="#d97706" opacity="0.88"/>
+<circle cx="582.1" cy="271.9" r="3.1" fill="#d97706" opacity="0.88"/>
+<circle cx="586.0" cy="269.2" r="3.1" fill="#d97706" opacity="0.88"/>
+<circle cx="599.1" cy="266.4" r="3.1" fill="#d97706" opacity="0.88"/>
+<circle cx="614.2" cy="265.6" r="3.1" fill="#d97706" opacity="0.88"/>
+<circle cx="561.2" cy="272.0" r="3.1" fill="#2563eb" opacity="0.88"/>
+<circle cx="577.2" cy="270.8" r="3.1" fill="#2563eb" opacity="0.88"/>
+<circle cx="577.2" cy="272.0" r="3.1" fill="#2563eb" opacity="0.88"/>
+<circle cx="581.6" cy="272.0" r="3.1" fill="#2563eb" opacity="0.88"/>
+<circle cx="588.4" cy="272.0" r="3.1" fill="#2563eb" opacity="0.88"/>
+<circle cx="586.9" cy="268.5" r="3.1" fill="#2563eb" opacity="0.88"/>
+<circle cx="564.4" cy="269.2" r="3.1" fill="#059669" opacity="0.88"/>
+<circle cx="567.5" cy="269.2" r="3.1" fill="#059669" opacity="0.88"/>
+<circle cx="569.6" cy="271.9" r="3.1" fill="#059669" opacity="0.88"/>
+<circle cx="570.9" cy="270.8" r="3.1" fill="#059669" opacity="0.88"/>
+<circle cx="569.6" cy="268.8" r="3.1" fill="#059669" opacity="0.88"/>
+<circle cx="622.7" cy="259.5" r="3.1" fill="#dc2626" opacity="0.88"/>
+<circle cx="764.2" cy="185.0" r="3.1" fill="#dc2626" opacity="0.88"/>
+<circle cx="833.3" cy="159.8" r="3.1" fill="#dc2626" opacity="0.88"/>
+<circle cx="930.2" cy="179.3" r="3.1" fill="#dc2626" opacity="0.88"/>
+<circle cx="930.2" cy="159.8" r="3.1" fill="#dc2626" opacity="0.88"/>
+<circle cx="912.8" cy="159.8" r="3.1" fill="#dc2626" opacity="0.88"/>
+<circle cx="561.8" cy="269.2" r="3.1" fill="#7c3aed" opacity="0.88"/>
+<circle cx="567.7" cy="269.2" r="3.1" fill="#7c3aed" opacity="0.88"/>
+<circle cx="573.1" cy="266.3" r="3.1" fill="#7c3aed" opacity="0.88"/>
+<circle cx="589.9" cy="260.9" r="3.1" fill="#7c3aed" opacity="0.88"/>
+<circle cx="627.7" cy="252.4" r="3.1" fill="#7c3aed" opacity="0.88"/>
+<circle cx="823.6" cy="182.2" r="3.1" fill="#7c3aed" opacity="0.88"/>
+<circle cx="651.8" cy="193.5" r="3.1" fill="#d97706" opacity="0.88"/>
+<circle cx="689.4" cy="201.9" r="3.1" fill="#d97706" opacity="0.88"/>
+<circle cx="731.0" cy="208.7" r="3.1" fill="#d97706" opacity="0.88"/>
+<circle cx="730.2" cy="207.5" r="3.1" fill="#d97706" opacity="0.88"/>
+<circle cx="734.1" cy="207.5" r="3.1" fill="#d97706" opacity="0.88"/>
+<circle cx="566.0" cy="269.2" r="3.1" fill="#2563eb" opacity="0.88"/>
+<circle cx="576.9" cy="271.5" r="3.1" fill="#2563eb" opacity="0.88"/>
+<circle cx="587.8" cy="260.9" r="3.1" fill="#2563eb" opacity="0.88"/>
+<circle cx="597.0" cy="246.8" r="5.2" fill="none" stroke="#111827" stroke-width="1.3"/>
+<circle cx="597.0" cy="246.8" r="3.1" fill="#2563eb" opacity="0.88"/>
+<circle cx="621.8" cy="227.2" r="3.1" fill="#2563eb" opacity="0.88"/>
+<circle cx="621.2" cy="227.2" r="3.1" fill="#2563eb" opacity="0.88"/>
+<circle cx="575.5" cy="264.1" r="3.1" fill="#059669" opacity="0.88"/>
+<circle cx="582.5" cy="262.6" r="3.1" fill="#059669" opacity="0.88"/>
+<circle cx="584.3" cy="256.7" r="3.1" fill="#059669" opacity="0.88"/>
+<circle cx="585.7" cy="249.6" r="3.1" fill="#059669" opacity="0.88"/>
+<circle cx="589.9" cy="232.7" r="3.1" fill="#059669" opacity="0.88"/>
+<rect x="566" y="56" width="194" height="58" rx="3" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.9"/>
+<text x="573" y="70" font-size="8.6" font-weight="700" fill="#0f172a">Spearman &rho; = 0.851 (p = 4.1&times;10&#8315;&#178;&#178;)</text>
+<text x="573" y="84" font-size="8.4" font-weight="700" fill="#047857">Audit32 Gate AUROC: 0.964 (&ge;10pp)</text>
+<text x="573" y="97" font-size="8.2" fill="#b91c1c">Spec-128 Gate AUROC: 0.583 (0% C@5%)</text>
+<text x="573" y="109" font-size="7.8" fill="#334155">&#9675; Black ring = Silent (&le;5pp MedQA drop)</text>
+</svg>

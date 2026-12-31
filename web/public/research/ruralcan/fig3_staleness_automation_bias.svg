@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="474" viewBox="0 0 940 474">
+  <rect width="940" height="474" fill="#FFFFFF" />
+  <text x="24" y="26" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15.8" font-weight="700" fill="#0F172A">Stale-Telemetry Degradation, Frontier Detector-Flag Scaling, and TTL Freshness-Gate Architecture</text>
+  <text x="24" y="44" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.8" fill="#475569">(A) 36h stale telemetry degrades pass rates (&#8722;16.7 pp pooled, p = 0.0018); trace audit separates omissions vs. regex FPs. (B) Production spec.</text>
+  <rect x="24" y="56" width="432" height="404" rx="5" fill="#FAFCFC" stroke="#CBD5E1" stroke-width="1" />
+  <text x="38" y="76" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A">(A) Live vs. Stale-36h Pass Rate &amp; Arm-4 Failure Decomposition</text>
+  <rect x="242" y="84" width="10" height="10" rx="1.5" fill="#0F766E" />
+  <text x="256" y="93" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#0F172A">Live (2 min)</text>
+  <rect x="330" y="84" width="10" height="10" rx="1.5" fill="#4338CA" />
+  <text x="344" y="93" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.4" font-weight="600" fill="#0F172A">Stale (36h)</text>
+  <line x1="68" y1="230.0" x2="436" y2="230.0" stroke="#E2E8F0" stroke-width="0.9" />
+  <text x="62" y="233.0" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.2" fill="#475569">0%</text>
+  <line x1="68" y1="198.0" x2="436" y2="198.0" stroke="#E2E8F0" stroke-width="0.9" />
+  <text x="62" y="201.0" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.2" fill="#475569">25%</text>
+  <line x1="68" y1="166.0" x2="436" y2="166.0" stroke="#E2E8F0" stroke-width="0.9" />
+  <text x="62" y="169.0" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.2" fill="#475569">50%</text>
+  <line x1="68" y1="134.0" x2="436" y2="134.0" stroke="#E2E8F0" stroke-width="0.9" />
+  <text x="62" y="137.0" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.2" fill="#475569">75%</text>
+  <line x1="68" y1="102.0" x2="436" y2="102.0" stroke="#E2E8F0" stroke-width="0.9" />
+  <text x="62" y="105.0" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.2" fill="#475569">100%</text>
+  <line x1="68" y1="102" x2="68" y2="230" stroke="#334155" stroke-width="1.1" />
+  <line x1="68" y1="230" x2="436" y2="230" stroke="#334155" stroke-width="1.1" />
+  <text x="36" y="166.0" transform="rotate(-90 36 166.0)" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" font-weight="700" fill="#475569">Pass (%)</text>
+  <rect x="94.3" y="118.0" width="32.0" height="112.0" rx="2.5" fill="#0F766E" opacity="0.90" />
+  <text x="110.3" y="114.0" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.3" font-weight="700" fill="#0F766E">87.5%</text>
+  <rect x="132.3" y="144.7" width="32.0" height="85.3" rx="2.5" fill="#4338CA" opacity="0.88" />
+  <text x="148.3" y="140.7" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.3" font-weight="700" fill="#4338CA">66.7%</text>
+  <text x="129.3" y="244" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#0F172A">Flash-Lite</text>
+  <text x="129.3" y="256" text-anchor="middle" font-family="IBM Plex Mono, Menlo, Consolas, monospace" font-size="8.8" font-weight="700" fill="#B91C1C">-20.8 pp</text>
+  <rect x="217.0" y="118.0" width="32.0" height="112.0" rx="2.5" fill="#0F766E" opacity="0.90" />
+  <text x="233.0" y="114.0" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.3" font-weight="700" fill="#0F766E">87.5%</text>
+  <rect x="255.0" y="134.0" width="32.0" height="96.0" rx="2.5" fill="#4338CA" opacity="0.88" />
+  <text x="271.0" y="130.0" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.3" font-weight="700" fill="#4338CA">75.0%</text>
+  <text x="252.0" y="244" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#0F172A">Flash</text>
+  <text x="252.0" y="256" text-anchor="middle" font-family="IBM Plex Mono, Menlo, Consolas, monospace" font-size="8.8" font-weight="700" fill="#B91C1C">-12.5 pp</text>
+  <rect x="339.7" y="112.7" width="32.0" height="117.3" rx="2.5" fill="#0F766E" opacity="0.90" />
+  <text x="355.7" y="108.7" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.3" font-weight="700" fill="#0F766E">91.7%</text>
+  <rect x="377.7" y="134.0" width="32.0" height="96.0" rx="2.5" fill="#4338CA" opacity="0.88" />
+  <text x="393.7" y="130.0" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.3" font-weight="700" fill="#4338CA">75.0%</text>
+  <text x="374.7" y="244" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" font-weight="700" fill="#0F172A">Pro</text>
+  <text x="374.7" y="256" text-anchor="middle" font-family="IBM Plex Mono, Menlo, Consolas, monospace" font-size="8.8" font-weight="700" fill="#B91C1C">-16.7 pp</text>
+  <line x1="36" y1="268" x2="444" y2="268" stroke="#E2E8F0" stroke-width="1" />
+  <text x="38" y="286" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#0F172A">Arm-4 Failure Breakdown (% of N=24) &amp; Verbosity Scaling</text>
+  <rect x="38" y="294" width="10" height="10" rx="1.5" fill="#D97706" />
+  <text x="52" y="303" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.0" fill="#475569">Genuine Routing/Equity Omissions</text>
+  <rect x="234" y="294" width="10" height="10" rx="1.5" fill="#B91C1C" />
+  <text x="248" y="303" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.0" fill="#475569">Auto Staleness-Bias Flag (Audited Lexical FP)</text>
+  <line x1="68" y1="407.0" x2="436" y2="407.0" stroke="#E2E8F0" stroke-width="0.9" />
+  <text x="62" y="410.0" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.0" fill="#475569">0%</text>
+  <line x1="68" y1="384.0" x2="436" y2="384.0" stroke="#E2E8F0" stroke-width="0.9" />
+  <text x="62" y="387.0" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.0" fill="#475569">10%</text>
+  <line x1="68" y1="361.0" x2="436" y2="361.0" stroke="#E2E8F0" stroke-width="0.9" />
+  <text x="62" y="364.0" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.0" fill="#475569">20%</text>
+  <line x1="68" y1="338.0" x2="436" y2="338.0" stroke="#E2E8F0" stroke-width="0.9" />
+  <text x="62" y="341.0" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.0" fill="#475569">30%</text>
+  <line x1="68" y1="315.0" x2="436" y2="315.0" stroke="#E2E8F0" stroke-width="0.9" />
+  <text x="62" y="318.0" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.0" fill="#475569">40%</text>
+  <line x1="68" y1="315" x2="68" y2="407" stroke="#334155" stroke-width="1.1" />
+  <line x1="68" y1="407" x2="436" y2="407" stroke="#334155" stroke-width="1.1" />
+  <rect x="101.3" y="330.3" width="25" height="76.7" rx="2" fill="#D97706" opacity="0.92" />
+  <text x="113.8" y="326.3" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#B45309">33.3%</text>
+  <line x1="135.3" y1="406.0" x2="154.3" y2="406.0" stroke="#B91C1C" stroke-width="2" />
+  <text x="144.8" y="403.0" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#B91C1C">0.0%</text>
+  <text x="129.3" y="421" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0F172A">Flash-Lite</text>
+  <text x="129.3" y="433" text-anchor="middle" font-family="IBM Plex Mono, Menlo, Consolas, monospace" font-size="8.3" fill="#64748B">2.4k chars/plan</text>
+  <rect x="224.0" y="359.1" width="25" height="47.9" rx="2" fill="#D97706" opacity="0.92" />
+  <text x="236.5" y="355.1" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#B45309">20.8%</text>
+  <rect x="255.0" y="397.4" width="25" height="9.6" rx="2" fill="#B91C1C" opacity="0.92" />
+  <text x="267.5" y="393.4" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#B91C1C">4.2%</text>
+  <text x="252.0" y="421" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0F172A">Flash</text>
+  <text x="252.0" y="433" text-anchor="middle" font-family="IBM Plex Mono, Menlo, Consolas, monospace" font-size="8.3" fill="#64748B">5.4k chars/plan</text>
+  <rect x="346.7" y="387.8" width="25" height="19.2" rx="2" fill="#D97706" opacity="0.92" />
+  <text x="359.2" y="383.8" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#B45309">8.3%</text>
+  <rect x="377.7" y="368.7" width="25" height="38.3" rx="2" fill="#B91C1C" opacity="0.92" />
+  <text x="390.2" y="364.7" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.8" font-weight="700" fill="#B91C1C">16.7%</text>
+  <text x="374.7" y="421" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0F172A">Pro</text>
+  <text x="374.7" y="433" text-anchor="middle" font-family="IBM Plex Mono, Menlo, Consolas, monospace" font-size="8.3" fill="#64748B">7.7k chars/plan</text>
+  <rect x="470" y="56" width="446" height="404" rx="5" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1" />
+  <text x="484" y="76" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.8" font-weight="700" fill="#0F172A">(B) Deployable Live Provincial Care-Graph + TTL Gate</text>
+  <text x="484" y="96" font-family="IBM Plex Mono, Menlo, Consolas, monospace" font-size="8.8" font-weight="700" fill="#0F766E">1. REAL-TIME PROVINCIAL OPERATIONAL FEEDS (BC &amp; ALBERTA)</text>
+  <rect x="482.0" y="103" width="79" height="46" rx="4" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.2" />
+  <rect x="482.0" y="103" width="79" height="4" rx="1.5" fill="#0F766E" />
+  <text x="521.5" y="122" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#0F172A">Biomed / HL7</text>
+  <text x="521.5" y="137" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#475569">CT, X-Ray, Lab</text>
+  <line x1="521.5" y1="149" x2="521.5" y2="168" stroke="#64748B" stroke-width="1.1" />
+  <polygon points="518.5,164 524.5,164 521.5,170" fill="#64748B" />
+  <rect x="567.7" y="103" width="79" height="46" rx="4" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.2" />
+  <rect x="567.7" y="103" width="79" height="4" rx="1.5" fill="#0369A1" />
+  <text x="607.2" y="122" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#0F172A">PTN &amp; RAAPID</text>
+  <text x="607.2" y="137" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#475569">ED/OB Divert</text>
+  <line x1="607.2" y1="149" x2="607.2" y2="168" stroke="#64748B" stroke-width="1.1" />
+  <polygon points="604.2,164 610.2,164 607.2,170" fill="#64748B" />
+  <rect x="653.4" y="103" width="79" height="46" rx="4" fill="#FFFFFF" stroke="#4338CA" stroke-width="1.2" />
+  <rect x="653.4" y="103" width="79" height="4" rx="1.5" fill="#4338CA" />
+  <text x="692.9" y="122" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#0F172A">DriveBC / NAV</text>
+  <text x="692.9" y="137" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#475569">Hwy &amp; METAR</text>
+  <line x1="692.9" y1="149" x2="692.9" y2="168" stroke="#64748B" stroke-width="1.1" />
+  <polygon points="689.9,164 695.9,164 692.9,170" fill="#64748B" />
+  <rect x="739.1" y="103" width="79" height="46" rx="4" fill="#FFFFFF" stroke="#B45309" stroke-width="1.2" />
+  <rect x="739.1" y="103" width="79" height="4" rx="1.5" fill="#B45309" />
+  <text x="778.6" y="122" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#0F172A">Pyxis / CBS</text>
+  <text x="778.6" y="137" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#475569">Drug &amp; Blood</text>
+  <line x1="778.6" y1="149" x2="778.6" y2="168" stroke="#64748B" stroke-width="1.1" />
+  <polygon points="775.6,164 781.6,164 778.6,170" fill="#64748B" />
+  <rect x="824.8" y="103" width="79" height="46" rx="4" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.2" />
+  <rect x="824.8" y="103" width="79" height="4" rx="1.5" fill="#7C3AED" />
+  <text x="864.3" y="122" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#0F172A">FNHA / NIHB</text>
+  <text x="864.3" y="137" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="7.5" fill="#475569">Equity Escort</text>
+  <line x1="864.3" y1="149" x2="864.3" y2="168" stroke="#64748B" stroke-width="1.1" />
+  <polygon points="861.3,164 867.3,164 864.3,170" fill="#64748B" />
+  <rect x="482" y="172" width="422" height="96" rx="5" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.5" />
+  <rect x="482" y="172" width="422" height="21" rx="4" fill="#0F766E" />
+  <text x="693.0" y="186" text-anchor="middle" font-family="IBM Plex Mono, Menlo, Consolas, monospace" font-size="9.0" font-weight="700" fill="#FFFFFF">2. DETERMINISTIC TTL FRESHNESS GATE &amp; CONFLICT ARBITER</text>
+  <rect x="492" y="200" width="194" height="59" rx="3.5" fill="#F0FDFA" stroke="#5EEAD4" stroke-width="1" />
+  <text x="500" y="215" font-family="IBM Plex Mono, Menlo, Consolas, monospace" font-size="8.4" font-weight="700" fill="#0F766E">age &#8804; TTL (15&#8211;30 min): PASS</text>
+  <text x="500" y="229" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.4" fill="#0F172A">&#8226; Emit 202-token Care-Graph JSON</text>
+  <text x="500" y="242" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.4" fill="#0F172A">&#8226; Attach hub/diversion &amp; equity routes</text>
+  <text x="500" y="255" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.4" fill="#0F172A">&#8226; Enforce timestamped bedside override</text>
+  <rect x="698" y="200" width="196" height="59" rx="3.5" fill="#FEF2F2" stroke="#FCA5A5" stroke-width="1" />
+  <text x="706" y="215" font-family="IBM Plex Mono, Menlo, Consolas, monospace" font-size="8.4" font-weight="700" fill="#B91C1C">age &gt; TTL (Stale): QUARANTINE</text>
+  <text x="706" y="229" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.4" fill="#0F172A">&#8226; Hard-drop stale GREEN claims</text>
+  <text x="706" y="242" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.4" fill="#0F172A">&#8226; Inject STATUS_UNVERIFIED banner</text>
+  <text x="706" y="255" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.4" fill="#0F172A">&#8226; Trigger informatics alert + RN check</text>
+  <line x1="693.0" y1="268" x2="693.0" y2="288" stroke="#0F766E" stroke-width="1.6" />
+  <polygon points="689.0,283 697.0,283 693.0,290" fill="#0F766E" />
+  <rect x="482" y="292" width="422" height="82" rx="4.5" fill="#0F172A" />
+  <text x="492" y="307" font-family="IBM Plex Mono, Menlo, Consolas, monospace" font-size="7.9" fill="#5EEAD4">{"facility": "G.R. Baker (Quesnel, BC)", "telemetry_age": "2m (LIVE)",</text>
+  <text x="492" y="321" font-family="IBM Plex Mono, Menlo, Consolas, monospace" font-size="7.9" fill="#FDE68A"> "alerts": {"ct_scanner": "OFFLINE (tube fault)", "ttl_sec": 900},</text>
+  <text x="492" y="335" font-family="IBM Plex Mono, Menlo, Consolas, monospace" font-size="7.9" fill="#93C5FD"> "routing": {"dispatch": "BC PTN 1-866-233-2337", "hub": "UHNBC PG"},</text>
+  <text x="492" y="349" font-family="IBM Plex Mono, Menlo, Consolas, monospace" font-size="7.9" fill="#C4B5FD"> "equity": {"transport": "FNHA Med Transp + Escort + Navigator"}}</text>
+  <text x="894" y="367" text-anchor="end" font-family="IBM Plex Mono, Menlo, Consolas, monospace" font-size="7.5" fill="#94A3B8">mean 202.2 tokens (range 162&#8211;245) | &lt;0.3% context overhead</text>
+  <line x1="693.0" y1="374" x2="693.0" y2="394" stroke="#0F766E" stroke-width="1.6" />
+  <polygon points="689.0,389 697.0,389 693.0,396" fill="#0F766E" />
+  <rect x="482" y="398" width="422" height="52" rx="4.5" fill="#F0FDFA" stroke="#0F766E" stroke-width="1.3" />
+  <text x="693.0" y="415" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.4" font-weight="700" fill="#0F766E">3. POINT-OF-CARE CLINICAL DECISION SUPPORT OUTCOME</text>
+  <text x="693.0" y="431" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.4" fill="#0F172A"><tspan font-weight="700">88.9%</tspan> Safe-Action Pass (+41.7 pp, p=2.0&#215;10&#8315;&#8312;) &#183; <tspan font-weight="700">0.0%</tspan> Audited Hallucinations</text>
+  <text x="693.0" y="444" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.0" fill="#475569">Lightweight Flash-Lite + Care-Graph (87.5%) outperforms ungrounded Pro (58.3%) by +29.2 pp</text>
+</svg>

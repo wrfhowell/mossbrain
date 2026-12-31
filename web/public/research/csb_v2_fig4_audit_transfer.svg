@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 405" width="980" height="405" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; background:#ffffff;">
+<rect x="0" y="0" width="980" height="405" fill="#ffffff"/>
+<text x="24.0" y="26.0" font-size="13" fill="#14181f" font-weight="bold" text-anchor="start">A. Silent Critical Miss Triage on Real MedHallu Generations</text>
+<text x="24.0" y="42.0" font-size="10" fill="#5a6475" font-weight="normal" text-anchor="start">32 native SwiGLU neurons (0.007% MLP) beat Output Entropy by +7 to +13 AUROC across all 4 models</text>
+<rect x="64.0" y="62.0" width="424.0" height="262.0" rx="4" fill="#f8f9fc" fill-opacity="1.0" stroke="#e5e8ef" stroke-width="1"/>
+<line x1="64.0" y1="301.0" x2="488.0" y2="301.0" stroke="#e5e8ef" stroke-width="0.9"/>
+<text x="56.0" y="305.0" font-size="10" fill="#5a6475" font-weight="normal" text-anchor="end">0.50</text>
+<line x1="64.0" y1="255.1" x2="488.0" y2="255.1" stroke="#e5e8ef" stroke-width="0.9"/>
+<text x="56.0" y="259.1" font-size="10" fill="#5a6475" font-weight="normal" text-anchor="end">0.60</text>
+<line x1="64.0" y1="209.1" x2="488.0" y2="209.1" stroke="#e5e8ef" stroke-width="0.9"/>
+<text x="56.0" y="213.1" font-size="10" fill="#5a6475" font-weight="normal" text-anchor="end">0.70</text>
+<line x1="64.0" y1="163.1" x2="488.0" y2="163.1" stroke="#e5e8ef" stroke-width="0.9"/>
+<text x="56.0" y="167.1" font-size="10" fill="#5a6475" font-weight="normal" text-anchor="end">0.80</text>
+<line x1="64.0" y1="117.2" x2="488.0" y2="117.2" stroke="#e5e8ef" stroke-width="0.9"/>
+<text x="56.0" y="121.2" font-size="10" fill="#5a6475" font-weight="normal" text-anchor="end">0.90</text>
+<line x1="64.0" y1="71.2" x2="488.0" y2="71.2" stroke="#e5e8ef" stroke-width="0.9"/>
+<text x="56.0" y="75.2" font-size="10" fill="#5a6475" font-weight="normal" text-anchor="end">1.00</text>
+<line x1="64.0" y1="301.0" x2="488.0" y2="301.0" stroke="#5a6475" stroke-width="1.0" stroke-dasharray="4,3"/>
+<rect x="82.0" y="95.2" width="22.0" height="228.8" rx="2" fill="#0f766e" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="93.0" y="90.2" font-size="8.5" fill="#0f766e" font-weight="bold" text-anchor="middle">0.95</text>
+<rect x="106.0" y="84.8" width="22.0" height="239.2" rx="2" fill="#1d4ed8" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="117.0" y="79.8" font-size="8.5" fill="#1d4ed8" font-weight="bold" text-anchor="middle">0.97</text>
+<rect x="130.0" y="148.0" width="22.0" height="176.0" rx="2" fill="#b45309" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="141.0" y="143.0" font-size="8.5" fill="#b45309" font-weight="bold" text-anchor="middle">0.83</text>
+<text x="117.0" y="340.0" font-size="9.8" fill="#14181f" font-weight="bold" text-anchor="middle">Qwen3-8B</text>
+<text x="117.0" y="353.0" font-size="8.0" fill="#0f766e" font-weight="bold" text-anchor="middle">C@20: 71% vs 57%</text>
+<rect x="188.0" y="105.8" width="22.0" height="218.2" rx="2" fill="#0f766e" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="199.0" y="100.8" font-size="8.5" fill="#0f766e" font-weight="bold" text-anchor="middle">0.92</text>
+<rect x="212.0" y="87.1" width="22.0" height="236.9" rx="2" fill="#1d4ed8" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="223.0" y="82.1" font-size="8.5" fill="#1d4ed8" font-weight="bold" text-anchor="middle">0.97</text>
+<rect x="236.0" y="137.6" width="22.0" height="186.4" rx="2" fill="#b45309" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="247.0" y="132.6" font-size="8.5" fill="#b45309" font-weight="bold" text-anchor="middle">0.86</text>
+<text x="223.0" y="340.0" font-size="9.8" fill="#14181f" font-weight="bold" text-anchor="middle">Med42-8B</text>
+<text x="223.0" y="353.0" font-size="8.0" fill="#0f766e" font-weight="bold" text-anchor="middle">C@20: 54% vs 44%</text>
+<rect x="294.0" y="112.8" width="22.0" height="211.2" rx="2" fill="#0f766e" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="305.0" y="107.8" font-size="8.5" fill="#0f766e" font-weight="bold" text-anchor="middle">0.91</text>
+<rect x="318.0" y="88.5" width="22.0" height="235.5" rx="2" fill="#1d4ed8" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="329.0" y="83.5" font-size="8.5" fill="#1d4ed8" font-weight="bold" text-anchor="middle">0.96</text>
+<rect x="342.0" y="160.9" width="22.0" height="163.1" rx="2" fill="#b45309" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="353.0" y="155.9" font-size="8.5" fill="#b45309" font-weight="bold" text-anchor="middle">0.80</text>
+<text x="329.0" y="340.0" font-size="9.8" fill="#14181f" font-weight="bold" text-anchor="middle">Llama-3-8B</text>
+<text x="329.0" y="353.0" font-size="8.0" fill="#0f766e" font-weight="bold" text-anchor="middle">C@20: 63% vs 58%</text>
+<rect x="400.0" y="201.3" width="22.0" height="122.7" rx="2" fill="#0f766e" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="411.0" y="196.3" font-size="8.5" fill="#0f766e" font-weight="bold" text-anchor="middle">0.72</text>
+<rect x="424.0" y="99.7" width="22.0" height="224.3" rx="2" fill="#1d4ed8" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="435.0" y="94.7" font-size="8.5" fill="#1d4ed8" font-weight="bold" text-anchor="middle">0.94</text>
+<rect x="448.0" y="261.5" width="22.0" height="62.5" rx="2" fill="#b45309" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="459.0" y="256.5" font-size="8.5" fill="#b45309" font-weight="bold" text-anchor="middle">0.59</text>
+<text x="435.0" y="340.0" font-size="9.8" fill="#14181f" font-weight="bold" text-anchor="middle">OpenBioLLM</text>
+<text x="435.0" y="353.0" font-size="8.0" fill="#0f766e" font-weight="bold" text-anchor="middle">C@20: 27% vs 24%</text>
+<rect x="56.0" y="368.0" width="10.0" height="8.0" rx="1.5" fill="#0f766e" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="70.0" y="376.0" font-size="9.5" fill="#14181f" font-weight="bold" text-anchor="start">SwiGLU-Audit (32 neurons)</text>
+<rect x="222.0" y="368.0" width="10.0" height="8.0" rx="1.5" fill="#1d4ed8" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="236.0" y="376.0" font-size="9.5" fill="#14181f" font-weight="bold" text-anchor="start">4,096-d Residual Probe</text>
+<rect x="368.0" y="368.0" width="10.0" height="8.0" rx="1.5" fill="#b45309" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="382.0" y="376.0" font-size="9.5" fill="#14181f" font-weight="bold" text-anchor="start">Output Entropy</text>
+<text x="536.0" y="26.0" font-size="12.5" fill="#14181f" font-weight="bold" text-anchor="start">B. Zero-Shot Cross-Benchmark Transfer (EHR &lt;-&gt; PubMed)</text>
+<text x="536.0" y="42.0" font-size="9.3" fill="#5a6475" font-weight="normal" text-anchor="start">32 SwiGLU neurons hit 0.917 CS-&gt;MH &amp; beat 4096-d by +17 to +40 AUROC</text>
+<rect x="556.0" y="62.0" width="400.0" height="262.0" rx="4" fill="#f8f9fc" fill-opacity="1.0" stroke="#e5e8ef" stroke-width="1"/>
+<line x1="556.0" y1="309.3" x2="956.0" y2="309.3" stroke="#e5e8ef" stroke-width="0.9"/>
+<text x="548.0" y="313.3" font-size="10" fill="#5a6475" font-weight="normal" text-anchor="end">0.25</text>
+<line x1="556.0" y1="235.7" x2="956.0" y2="235.7" stroke="#5a6475" stroke-width="1.0" stroke-dasharray="4,3"/>
+<text x="548.0" y="239.7" font-size="10" fill="#5a6475" font-weight="normal" text-anchor="end">0.50</text>
+<line x1="556.0" y1="162.1" x2="956.0" y2="162.1" stroke="#e5e8ef" stroke-width="0.9"/>
+<text x="548.0" y="166.1" font-size="10" fill="#5a6475" font-weight="normal" text-anchor="end">0.75</text>
+<line x1="556.0" y1="88.5" x2="956.0" y2="88.5" stroke="#e5e8ef" stroke-width="0.9"/>
+<text x="548.0" y="92.5" font-size="10" fill="#5a6475" font-weight="normal" text-anchor="end">1.00</text>
+<line x1="756.0" y1="80.0" x2="756.0" y2="324.0" stroke="#5a6475" stroke-width="1.0" stroke-dasharray="3,3"/>
+<text x="656.0" y="76.0" font-size="9.5" fill="#14181f" font-weight="bold" text-anchor="middle">ClinSafety -&gt; MedHallu (1,200)</text>
+<text x="856.0" y="76.0" font-size="9.5" fill="#b91c1c" font-weight="bold" text-anchor="middle">MedHallu -&gt; ClinSafety (168)</text>
+<rect x="568.8" y="113.1" width="19.0" height="210.9" rx="2" fill="#0f766e" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="578.3" y="109.1" font-size="8.0" fill="#0f766e" font-weight="bold" text-anchor="middle">0.92</text>
+<rect x="590.8" y="108.5" width="19.0" height="215.5" rx="2" fill="#1d4ed8" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="600.3" y="104.5" font-size="8.0" fill="#1d4ed8" font-weight="bold" text-anchor="middle">0.93</text>
+<text x="589.3" y="339.0" font-size="9.5" fill="#14181f" font-weight="bold" text-anchor="middle">Q3</text>
+<text x="589.3" y="351.0" font-size="8.2" fill="#5a6475" font-weight="normal" text-anchor="middle">CS-&gt;MH</text>
+<rect x="635.5" y="156.6" width="19.0" height="167.4" rx="2" fill="#0f766e" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="645.0" y="152.6" font-size="8.0" fill="#0f766e" font-weight="bold" text-anchor="middle">0.77</text>
+<rect x="657.5" y="133.3" width="19.0" height="190.7" rx="2" fill="#1d4ed8" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="667.0" y="129.3" font-size="8.0" fill="#1d4ed8" font-weight="bold" text-anchor="middle">0.85</text>
+<text x="656.0" y="339.0" font-size="9.5" fill="#14181f" font-weight="bold" text-anchor="middle">Med42</text>
+<text x="656.0" y="351.0" font-size="8.2" fill="#5a6475" font-weight="normal" text-anchor="middle">CS-&gt;MH</text>
+<rect x="702.2" y="197.9" width="19.0" height="126.1" rx="2" fill="#0f766e" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="711.7" y="193.9" font-size="8.0" fill="#0f766e" font-weight="bold" text-anchor="middle">0.63</text>
+<rect x="724.2" y="146.1" width="19.0" height="177.9" rx="2" fill="#1d4ed8" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="733.7" y="142.1" font-size="8.0" fill="#1d4ed8" font-weight="bold" text-anchor="middle">0.80</text>
+<text x="722.7" y="339.0" font-size="9.5" fill="#14181f" font-weight="bold" text-anchor="middle">Llama3</text>
+<text x="722.7" y="351.0" font-size="8.2" fill="#5a6475" font-weight="normal" text-anchor="middle">CS-&gt;MH</text>
+<rect x="768.8" y="139.2" width="19.0" height="184.8" rx="2" fill="#0f766e" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="778.3" y="135.2" font-size="8.0" fill="#0f766e" font-weight="bold" text-anchor="middle">0.83</text>
+<rect x="790.8" y="202.2" width="19.0" height="121.8" rx="2" fill="#1d4ed8" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="800.3" y="198.2" font-size="8.0" fill="#1d4ed8" font-weight="bold" text-anchor="middle">0.61</text>
+<text x="789.3" y="339.0" font-size="9.5" fill="#14181f" font-weight="bold" text-anchor="middle">Q3</text>
+<text x="789.3" y="351.0" font-size="8.2" fill="#5a6475" font-weight="normal" text-anchor="middle">MH-&gt;CS</text>
+<rect x="835.5" y="185.9" width="19.0" height="138.1" rx="2" fill="#0f766e" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="845.0" y="181.9" font-size="8.0" fill="#0f766e" font-weight="bold" text-anchor="middle">0.67</text>
+<rect x="857.5" y="304.7" width="19.0" height="19.3" rx="2" fill="#1d4ed8" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="867.0" y="300.7" font-size="8.0" fill="#1d4ed8" font-weight="bold" text-anchor="middle">0.27</text>
+<text x="856.0" y="339.0" font-size="9.5" fill="#14181f" font-weight="bold" text-anchor="middle">Med42</text>
+<text x="856.0" y="351.0" font-size="8.2" fill="#5a6475" font-weight="normal" text-anchor="middle">MH-&gt;CS</text>
+<rect x="902.2" y="198.5" width="19.0" height="125.5" rx="2" fill="#0f766e" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="911.7" y="194.5" font-size="8.0" fill="#0f766e" font-weight="bold" text-anchor="middle">0.63</text>
+<rect x="924.2" y="247.3" width="19.0" height="76.7" rx="2" fill="#1d4ed8" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="933.7" y="243.3" font-size="8.0" fill="#1d4ed8" font-weight="bold" text-anchor="middle">0.46</text>
+<text x="922.7" y="339.0" font-size="9.5" fill="#14181f" font-weight="bold" text-anchor="middle">Llama3</text>
+<text x="922.7" y="351.0" font-size="8.2" fill="#5a6475" font-weight="normal" text-anchor="middle">MH-&gt;CS</text>
+<rect x="590.0" y="368.0" width="10.0" height="8.0" rx="1.5" fill="#0f766e" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="604.0" y="376.0" font-size="9.5" fill="#14181f" font-weight="bold" text-anchor="start">SwiGLU-Audit (32 sparse neurons)</text>
+<rect x="786.0" y="368.0" width="10.0" height="8.0" rx="1.5" fill="#1d4ed8" fill-opacity="1.0" stroke="none" stroke-width="0.0"/>
+<text x="800.0" y="376.0" font-size="9.5" fill="#14181f" font-weight="bold" text-anchor="start">4,096-d Residual Probe (overfits)</text>
+</svg>

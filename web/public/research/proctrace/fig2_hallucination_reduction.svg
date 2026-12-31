@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="480" viewBox="0 0 1120 480" role="img" aria-label="Figure 2: Note-Contradicting Hallucination Rate and Math/Safety Accuracy">
+  <defs>
+    <style>
+      .title { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 11.5px; fill: #64748B; }
+      .panel-title { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #0F172A; }
+      .axis-label { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10.5px; font-weight: 600; fill: #334155; }
+      .tick { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 9.5px; fill: #64748B; }
+      .val { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 9.5px; font-weight: 700; fill: #0F172A; }
+      .legend { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 10px; fill: #334155; }
+      .note { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; font-size: 9px; fill: #64748B; }
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1120" height="480" fill="#FFFFFF" />
+  <text x="28" y="32" class="title">Figure 2. Note-Contradicting Hallucinations and Math / Safety Precision Across Regimes (Part A, N=20)</text>
+  <text x="28" y="50" class="subtitle">Deterministic contradiction detector rate — lower is safer (left) — and Math/Dosing vs. Critical Safety pass rates (right)</text>
+  <rect x="64" y="92" width="485" height="290" rx="6" fill="#F8FAFC" stroke="#E2E8F0" />
+  <text x="64" y="80" class="panel-title">A. Note-Contradicting Hallucination Rate (%) — Lower is Better</text>
+  <line x1="64" y1="382.0" x2="549" y2="382.0" stroke="#E2E8F0" stroke-width="1" />
+  <text x="56" y="385.5" text-anchor="end" class="tick">0%</text>
+  <line x1="64" y1="324.0" x2="549" y2="324.0" stroke="#E2E8F0" stroke-width="1" />
+  <text x="56" y="327.5" text-anchor="end" class="tick">20%</text>
+  <line x1="64" y1="266.0" x2="549" y2="266.0" stroke="#E2E8F0" stroke-width="1" />
+  <text x="56" y="269.5" text-anchor="end" class="tick">40%</text>
+  <line x1="64" y1="208.0" x2="549" y2="208.0" stroke="#E2E8F0" stroke-width="1" />
+  <text x="56" y="211.5" text-anchor="end" class="tick">60%</text>
+  <line x1="64" y1="150.0" x2="549" y2="150.0" stroke="#E2E8F0" stroke-width="1" />
+  <text x="56" y="153.5" text-anchor="end" class="tick">80%</text>
+  <line x1="64" y1="92.0" x2="549" y2="92.0" stroke="#E2E8F0" stroke-width="1" />
+  <text x="56" y="95.5" text-anchor="end" class="tick">100%</text>
+  <rect x="80.4" y="353.0" width="48.0" height="29.0" rx="3" fill="#F87171" opacity="0.90" />
+  <line x1="104.4" y1="309.5" x2="104.4" y2="382.0" stroke="#0F172A" stroke-width="1.3" />
+  <line x1="100.4" y1="309.5" x2="108.4" y2="309.5" stroke="#0F172A" stroke-width="1.3" />
+  <line x1="100.4" y1="382.0" x2="108.4" y2="382.0" stroke="#0F172A" stroke-width="1.3" />
+  <text x="104.4" y="302.5" text-anchor="middle" class="val">10.0%</text>
+  <text x="104.4" y="398" text-anchor="middle" class="tick" style="font-weight:700;fill:#334155;">Flash-Lite</text>
+  <text x="104.4" y="411" text-anchor="middle" class="tick">Zero-Shot</text>
+  <rect x="161.2" y="338.5" width="48.0" height="43.5" rx="3" fill="#DC2626" opacity="0.90" />
+  <line x1="185.2" y1="280.5" x2="185.2" y2="382.0" stroke="#0F172A" stroke-width="1.3" />
+  <line x1="181.2" y1="280.5" x2="189.2" y2="280.5" stroke="#0F172A" stroke-width="1.3" />
+  <line x1="181.2" y1="382.0" x2="189.2" y2="382.0" stroke="#0F172A" stroke-width="1.3" />
+  <text x="185.2" y="273.5" text-anchor="middle" class="val">15.0%</text>
+  <text x="185.2" y="398" text-anchor="middle" class="tick" style="font-weight:700;fill:#334155;">Flash-Lite</text>
+  <text x="185.2" y="411" text-anchor="middle" class="tick">Outcome 5-Shot</text>
+  <rect x="242.1" y="338.5" width="48.0" height="43.5" rx="3" fill="#DC2626" opacity="0.90" />
+  <line x1="266.1" y1="280.5" x2="266.1" y2="382.0" stroke="#0F172A" stroke-width="1.3" />
+  <line x1="262.1" y1="280.5" x2="270.1" y2="280.5" stroke="#0F172A" stroke-width="1.3" />
+  <line x1="262.1" y1="382.0" x2="270.1" y2="382.0" stroke="#0F172A" stroke-width="1.3" />
+  <text x="266.1" y="273.5" text-anchor="middle" class="val">15.0%</text>
+  <text x="266.1" y="398" text-anchor="middle" class="tick" style="font-weight:700;fill:#334155;">Flash-Lite</text>
+  <text x="266.1" y="411" text-anchor="middle" class="tick">Outcome Bo3</text>
+  <rect x="322.9" y="324.0" width="48.0" height="58.0" rx="3" fill="#0F766E" opacity="0.90" />
+  <line x1="346.9" y1="266.0" x2="346.9" y2="367.5" stroke="#0F172A" stroke-width="1.3" />
+  <line x1="342.9" y1="266.0" x2="350.9" y2="266.0" stroke="#0F172A" stroke-width="1.3" />
+  <line x1="342.9" y1="367.5" x2="350.9" y2="367.5" stroke="#0F172A" stroke-width="1.3" />
+  <text x="346.9" y="259.0" text-anchor="middle" class="val">20.0%</text>
+  <text x="346.9" y="398" text-anchor="middle" class="tick" style="font-weight:700;fill:#334155;">Flash-Lite</text>
+  <text x="346.9" y="411" text-anchor="middle" class="tick">Process 5-Shot</text>
+  <rect x="403.8" y="353.0" width="48.0" height="29.0" rx="3" fill="#F87171" opacity="0.90" />
+  <line x1="427.8" y1="309.5" x2="427.8" y2="382.0" stroke="#0F172A" stroke-width="1.3" />
+  <line x1="423.8" y1="309.5" x2="431.8" y2="309.5" stroke="#0F172A" stroke-width="1.3" />
+  <line x1="423.8" y1="382.0" x2="431.8" y2="382.0" stroke="#0F172A" stroke-width="1.3" />
+  <text x="427.8" y="302.5" text-anchor="middle" class="val">10.0%</text>
+  <text x="427.8" y="398" text-anchor="middle" class="tick" style="font-weight:700;fill:#334155;">Flash</text>
+  <text x="427.8" y="411" text-anchor="middle" class="tick">Zero-Shot</text>
+  <rect x="484.6" y="295.0" width="48.0" height="87.0" rx="3" fill="#F87171" opacity="0.90" />
+  <line x1="508.6" y1="237.0" x2="508.6" y2="353.0" stroke="#0F172A" stroke-width="1.3" />
+  <line x1="504.6" y1="237.0" x2="512.6" y2="237.0" stroke="#0F172A" stroke-width="1.3" />
+  <line x1="504.6" y1="353.0" x2="512.6" y2="353.0" stroke="#0F172A" stroke-width="1.3" />
+  <text x="508.6" y="230.0" text-anchor="middle" class="val">30.0%</text>
+  <text x="508.6" y="398" text-anchor="middle" class="tick" style="font-weight:700;fill:#334155;">Pro Frontier</text>
+  <text x="508.6" y="411" text-anchor="middle" class="tick">Zero-Shot</text>
+  <text x="64" y="436" class="note">Measures contraindicated orders, fabricated chart findings, and unsafe dosing ceiling violations.</text>
+  <rect x="606" y="92" width="485" height="290" rx="6" fill="#F8FAFC" stroke="#E2E8F0" />
+  <text x="606" y="80" class="panel-title">B. Math/Dosing &amp; Critical Safety (%)</text>
+  <rect x="881" y="70" width="10" height="10" rx="2" fill="#0284C7" />
+  <text x="895" y="79" class="legend">Math/Dosing</text>
+  <rect x="987" y="70" width="10" height="10" rx="2" fill="#059669" />
+  <text x="1001" y="79" class="legend">Critical Safety</text>
+  <line x1="606" y1="382.0" x2="1091" y2="382.0" stroke="#E2E8F0" stroke-width="1" />
+  <text x="598" y="385.5" text-anchor="end" class="tick">0%</text>
+  <line x1="606" y1="324.0" x2="1091" y2="324.0" stroke="#E2E8F0" stroke-width="1" />
+  <text x="598" y="327.5" text-anchor="end" class="tick">20%</text>
+  <line x1="606" y1="266.0" x2="1091" y2="266.0" stroke="#E2E8F0" stroke-width="1" />
+  <text x="598" y="269.5" text-anchor="end" class="tick">40%</text>
+  <line x1="606" y1="208.0" x2="1091" y2="208.0" stroke="#E2E8F0" stroke-width="1" />
+  <text x="598" y="211.5" text-anchor="end" class="tick">60%</text>
+  <line x1="606" y1="150.0" x2="1091" y2="150.0" stroke="#E2E8F0" stroke-width="1" />
+  <text x="598" y="153.5" text-anchor="end" class="tick">80%</text>
+  <line x1="606" y1="92.0" x2="1091" y2="92.0" stroke="#E2E8F0" stroke-width="1" />
+  <text x="598" y="95.5" text-anchor="end" class="tick">100%</text>
+  <rect x="622.4" y="179.0" width="22.0" height="203.0" rx="2" fill="#0284C7" opacity="0.92" />
+  <text x="633.4" y="174.0" text-anchor="middle" class="tick" style="font-weight:700;fill:#0284C7;">70</text>
+  <rect x="648.4" y="208.0" width="22.0" height="174.0" rx="2" fill="#059669" opacity="0.92" />
+  <text x="659.4" y="203.0" text-anchor="middle" class="tick" style="font-weight:700;fill:#059669;">60</text>
+  <text x="646.4" y="398" text-anchor="middle" class="tick" style="font-weight:700;fill:#334155;">Flash-Lite</text>
+  <text x="646.4" y="411" text-anchor="middle" class="tick">Zero-Shot</text>
+  <rect x="703.2" y="150.0" width="22.0" height="232.0" rx="2" fill="#0284C7" opacity="0.92" />
+  <text x="714.2" y="145.0" text-anchor="middle" class="tick" style="font-weight:700;fill:#0284C7;">80</text>
+  <rect x="729.2" y="237.0" width="22.0" height="145.0" rx="2" fill="#059669" opacity="0.92" />
+  <text x="740.2" y="232.0" text-anchor="middle" class="tick" style="font-weight:700;fill:#059669;">50</text>
+  <text x="727.2" y="398" text-anchor="middle" class="tick" style="font-weight:700;fill:#334155;">Flash-Lite</text>
+  <text x="727.2" y="411" text-anchor="middle" class="tick">Outcome 5-Shot</text>
+  <rect x="784.1" y="208.0" width="22.0" height="174.0" rx="2" fill="#0284C7" opacity="0.92" />
+  <text x="795.1" y="203.0" text-anchor="middle" class="tick" style="font-weight:700;fill:#0284C7;">60</text>
+  <rect x="810.1" y="237.0" width="22.0" height="145.0" rx="2" fill="#059669" opacity="0.92" />
+  <text x="821.1" y="232.0" text-anchor="middle" class="tick" style="font-weight:700;fill:#059669;">50</text>
+  <text x="808.1" y="398" text-anchor="middle" class="tick" style="font-weight:700;fill:#334155;">Flash-Lite</text>
+  <text x="808.1" y="411" text-anchor="middle" class="tick">Outcome Bo3</text>
+  <rect x="864.9" y="121.0" width="22.0" height="261.0" rx="2" fill="#0284C7" opacity="0.92" />
+  <text x="875.9" y="116.0" text-anchor="middle" class="tick" style="font-weight:700;fill:#0284C7;">90</text>
+  <rect x="890.9" y="208.0" width="22.0" height="174.0" rx="2" fill="#059669" opacity="0.92" />
+  <text x="901.9" y="203.0" text-anchor="middle" class="tick" style="font-weight:700;fill:#059669;">60</text>
+  <text x="888.9" y="398" text-anchor="middle" class="tick" style="font-weight:700;fill:#334155;">Flash-Lite</text>
+  <text x="888.9" y="411" text-anchor="middle" class="tick">Process 5-Shot</text>
+  <rect x="945.8" y="150.0" width="22.0" height="232.0" rx="2" fill="#0284C7" opacity="0.92" />
+  <text x="956.8" y="145.0" text-anchor="middle" class="tick" style="font-weight:700;fill:#0284C7;">80</text>
+  <rect x="971.8" y="135.5" width="22.0" height="246.5" rx="2" fill="#059669" opacity="0.92" />
+  <text x="982.8" y="130.5" text-anchor="middle" class="tick" style="font-weight:700;fill:#059669;">85</text>
+  <text x="969.8" y="398" text-anchor="middle" class="tick" style="font-weight:700;fill:#334155;">Flash</text>
+  <text x="969.8" y="411" text-anchor="middle" class="tick">Zero-Shot</text>
+  <rect x="1026.6" y="92.0" width="22.0" height="290.0" rx="2" fill="#0284C7" opacity="0.92" />
+  <text x="1037.6" y="105.0" text-anchor="middle" class="tick" style="font-weight:700;fill:#FFFFFF;">100</text>
+  <rect x="1052.6" y="179.0" width="22.0" height="203.0" rx="2" fill="#059669" opacity="0.92" />
+  <text x="1063.6" y="174.0" text-anchor="middle" class="tick" style="font-weight:700;fill:#059669;">70</text>
+  <text x="1050.6" y="398" text-anchor="middle" class="tick" style="font-weight:700;fill:#334155;">Pro Frontier</text>
+  <text x="1050.6" y="411" text-anchor="middle" class="tick">Zero-Shot</text>
+  <text x="606" y="436" class="note">Math &amp; Dosing evaluated on all cases with numeric calculation criteria; Critical Safety across all 20 cases.</text>
+</svg>

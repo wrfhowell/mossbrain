@@ -1,0 +1,206 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="495" viewBox="0 0 1080 495">
+<style>
+  text { font-family: 'Helvetica Neue', Arial, sans-serif; fill: #0F172A; }
+  .title { font-size: 15px; font-weight: 700; }
+  .subtitle { font-size: 11.5px; fill: #475569; }
+  .panel-title { font-size: 13px; font-weight: 700; }
+  .axis-label { font-size: 11.5px; font-weight: 600; fill: #334155; }
+  .tick { font-size: 10px; fill: #475569; }
+  .val { font-size: 9.5px; font-weight: 600; }
+  .legend { font-size: 10.5px; fill: #1E293B; }
+</style>
+<rect x="0" y="0" width="1080" height="495" fill="#FFFFFF"/>
+<text x="540" y="28" text-anchor="middle" class="title">Figure 2. Same-Process Multi-Patient Interleaving: Flat TMI vs. Entity-Anchored TMI</text>
+<text x="540" y="46" text-anchor="middle" class="subtitle">Disentanglement ARI and Kinetic Patient-Mixing Error Rate (%) across 4 De-ID regimes (bars = pooled mean ± 95% CI; dots = model tiers)</text>
+<text x="290.0" y="74" text-anchor="middle" class="panel-title">A. Disentanglement Adjusted Rand Index (ARI)</text>
+<line x1="75" y1="372.0" x2="505" y2="372.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="67" y="375.5" text-anchor="end" class="tick">0.0</text>
+<line x1="75" y1="320.0" x2="505" y2="320.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="67" y="323.5" text-anchor="end" class="tick">0.2</text>
+<line x1="75" y1="268.0" x2="505" y2="268.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="67" y="271.5" text-anchor="end" class="tick">0.4</text>
+<line x1="75" y1="216.0" x2="505" y2="216.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="67" y="219.5" text-anchor="end" class="tick">0.6</text>
+<line x1="75" y1="164.0" x2="505" y2="164.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="67" y="167.5" text-anchor="end" class="tick">0.8</text>
+<line x1="75" y1="112.0" x2="505" y2="112.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="67" y="115.5" text-anchor="end" class="tick">1.0</text>
+<line x1="75" y1="372" x2="505" y2="372" stroke="#334155" stroke-width="1.4"/>
+<line x1="75" y1="112" x2="75" y2="372" stroke="#334155" stroke-width="1.4"/>
+<text x="31" y="242.0" text-anchor="middle" class="axis-label" transform="rotate(-90 31 242.0)">Adjusted Rand Index (higher is better)</text>
+<rect x="93.8" y="112.9" width="32.0" height="259.1" fill="#64748B" opacity="0.88" rx="3"/>
+<line x1="109.8" y1="112.0" x2="109.8" y2="114.8" stroke="#0F172A" stroke-width="1.5"/>
+<line x1="105.8" y1="112.0" x2="113.8" y2="112.0" stroke="#0F172A" stroke-width="1.3"/>
+<line x1="105.8" y1="114.8" x2="113.8" y2="114.8" stroke="#0F172A" stroke-width="1.3"/>
+<circle cx="103.2" cy="114.8" r="3.2" fill="#3B82F6" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="109.8" cy="112.0" r="3.2" fill="#0F766E" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="116.2" cy="112.0" r="3.2" fill="#7C3AED" stroke="#FFFFFF" stroke-width="0.9"/>
+<text x="109.8" y="101.5" text-anchor="middle" class="val">1.00</text>
+<rect x="131.8" y="112.0" width="32.0" height="260.0" fill="#0F766E" opacity="0.88" rx="3"/>
+<line x1="147.8" y1="112.0" x2="147.8" y2="112.0" stroke="#0F172A" stroke-width="1.5"/>
+<line x1="143.8" y1="112.0" x2="151.8" y2="112.0" stroke="#0F172A" stroke-width="1.3"/>
+<line x1="143.8" y1="112.0" x2="151.8" y2="112.0" stroke="#0F172A" stroke-width="1.3"/>
+<circle cx="141.2" cy="112.0" r="3.2" fill="#3B82F6" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="147.8" cy="112.0" r="3.2" fill="#0F766E" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="154.2" cy="112.0" r="3.2" fill="#7C3AED" stroke="#FFFFFF" stroke-width="0.9"/>
+<text x="147.8" y="101.5" text-anchor="middle" class="val">1.00</text>
+<text x="128.8" y="388" text-anchor="middle" class="tick" style="font-weight:600;">Raw</text>
+<text x="128.8" y="401" text-anchor="middle" class="tick">(100% PHI)</text>
+<rect x="201.2" y="113.8" width="32.0" height="258.2" fill="#64748B" opacity="0.88" rx="3"/>
+<line x1="217.2" y1="112.0" x2="217.2" y2="116.3" stroke="#0F172A" stroke-width="1.5"/>
+<line x1="213.2" y1="112.0" x2="221.2" y2="112.0" stroke="#0F172A" stroke-width="1.3"/>
+<line x1="213.2" y1="116.3" x2="221.2" y2="116.3" stroke="#0F172A" stroke-width="1.3"/>
+<circle cx="210.8" cy="117.3" r="3.2" fill="#3B82F6" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="217.2" cy="112.0" r="3.2" fill="#0F766E" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="223.8" cy="112.0" r="3.2" fill="#7C3AED" stroke="#FFFFFF" stroke-width="0.9"/>
+<text x="217.2" y="101.5" text-anchor="middle" class="val">0.99</text>
+<rect x="239.2" y="113.2" width="32.0" height="258.8" fill="#0F766E" opacity="0.88" rx="3"/>
+<line x1="255.2" y1="112.0" x2="255.2" y2="114.6" stroke="#0F172A" stroke-width="1.5"/>
+<line x1="251.2" y1="112.0" x2="259.2" y2="112.0" stroke="#0F172A" stroke-width="1.3"/>
+<line x1="251.2" y1="114.6" x2="259.2" y2="114.6" stroke="#0F172A" stroke-width="1.3"/>
+<circle cx="248.8" cy="115.5" r="3.2" fill="#3B82F6" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="255.2" cy="112.0" r="3.2" fill="#0F766E" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="261.8" cy="112.0" r="3.2" fill="#7C3AED" stroke="#FFFFFF" stroke-width="0.9"/>
+<text x="255.2" y="101.5" text-anchor="middle" class="val">1.00</text>
+<text x="236.2" y="388" text-anchor="middle" class="tick" style="font-weight:600;">Find &amp; Mask</text>
+<text x="236.2" y="401" text-anchor="middle" class="tick">(NER/OCR)</text>
+<rect x="308.8" y="308.4" width="32.0" height="63.6" fill="#64748B" opacity="0.88" rx="3"/>
+<line x1="324.8" y1="289.6" x2="324.8" y2="326.4" stroke="#0F172A" stroke-width="1.5"/>
+<line x1="320.8" y1="289.6" x2="328.8" y2="289.6" stroke="#0F172A" stroke-width="1.3"/>
+<line x1="320.8" y1="326.4" x2="328.8" y2="326.4" stroke="#0F172A" stroke-width="1.3"/>
+<circle cx="318.2" cy="362.9" r="3.2" fill="#3B82F6" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="324.8" cy="283.2" r="3.2" fill="#0F766E" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="331.2" cy="279.2" r="3.2" fill="#7C3AED" stroke="#FFFFFF" stroke-width="0.9"/>
+<text x="324.8" y="268.7" text-anchor="middle" class="val">0.24</text>
+<rect x="346.8" y="302.8" width="32.0" height="69.2" fill="#0F766E" opacity="0.88" rx="3"/>
+<line x1="362.8" y1="283.7" x2="362.8" y2="321.7" stroke="#0F172A" stroke-width="1.5"/>
+<line x1="358.8" y1="283.7" x2="366.8" y2="283.7" stroke="#0F172A" stroke-width="1.3"/>
+<line x1="358.8" y1="321.7" x2="366.8" y2="321.7" stroke="#0F172A" stroke-width="1.3"/>
+<circle cx="356.2" cy="354.3" r="3.2" fill="#3B82F6" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="362.8" cy="279.2" r="3.2" fill="#0F766E" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="369.2" cy="274.8" r="3.2" fill="#7C3AED" stroke="#FFFFFF" stroke-width="0.9"/>
+<text x="362.8" y="264.3" text-anchor="middle" class="val">0.27</text>
+<text x="343.8" y="388" text-anchor="middle" class="tick" style="font-weight:600;">Hide-by-Default</text>
+<text x="343.8" y="401" text-anchor="middle" class="tick">(Chrome Only)</text>
+<rect x="416.2" y="113.4" width="32.0" height="258.6" fill="#64748B" opacity="0.88" rx="3"/>
+<line x1="432.2" y1="112.0" x2="432.2" y2="115.7" stroke="#0F172A" stroke-width="1.5"/>
+<line x1="428.2" y1="112.0" x2="436.2" y2="112.0" stroke="#0F172A" stroke-width="1.3"/>
+<line x1="428.2" y1="115.7" x2="436.2" y2="115.7" stroke="#0F172A" stroke-width="1.3"/>
+<circle cx="425.8" cy="116.2" r="3.2" fill="#3B82F6" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="432.2" cy="112.0" r="3.2" fill="#0F766E" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="438.8" cy="112.0" r="3.2" fill="#7C3AED" stroke="#FFFFFF" stroke-width="0.9"/>
+<text x="432.2" y="101.5" text-anchor="middle" class="val">0.99</text>
+<rect x="454.2" y="112.0" width="32.0" height="260.0" fill="#0F766E" opacity="0.88" rx="3"/>
+<line x1="470.2" y1="112.0" x2="470.2" y2="112.0" stroke="#0F172A" stroke-width="1.5"/>
+<line x1="466.2" y1="112.0" x2="474.2" y2="112.0" stroke="#0F172A" stroke-width="1.3"/>
+<line x1="466.2" y1="112.0" x2="474.2" y2="112.0" stroke="#0F172A" stroke-width="1.3"/>
+<circle cx="463.8" cy="112.0" r="3.2" fill="#3B82F6" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="470.2" cy="112.0" r="3.2" fill="#0F766E" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="476.8" cy="112.0" r="3.2" fill="#7C3AED" stroke="#FFFFFF" stroke-width="0.9"/>
+<text x="470.2" y="101.5" text-anchor="middle" class="val">1.00</text>
+<text x="451.2" y="388" text-anchor="middle" class="tick" style="font-weight:600;">Two-Path</text>
+<text x="451.2" y="401" text-anchor="middle" class="tick">(Pseudonym+Facts)</text>
+<text x="810.0" y="74" text-anchor="middle" class="panel-title">B. Patient-Mixing Error Rate (%)</text>
+<line x1="595" y1="372.0" x2="1025" y2="372.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="587" y="375.5" text-anchor="end" class="tick">0%</text>
+<line x1="595" y1="320.0" x2="1025" y2="320.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="587" y="323.5" text-anchor="end" class="tick">20%</text>
+<line x1="595" y1="268.0" x2="1025" y2="268.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="587" y="271.5" text-anchor="end" class="tick">40%</text>
+<line x1="595" y1="216.0" x2="1025" y2="216.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="587" y="219.5" text-anchor="end" class="tick">60%</text>
+<line x1="595" y1="164.0" x2="1025" y2="164.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="587" y="167.5" text-anchor="end" class="tick">80%</text>
+<line x1="595" y1="112.0" x2="1025" y2="112.0" stroke="#E2E8F0" stroke-width="1"/>
+<text x="587" y="115.5" text-anchor="end" class="tick">100%</text>
+<line x1="595" y1="371.0" x2="1025" y2="371.0" stroke="#059669" stroke-width="1.6" stroke-dasharray="4,3"/>
+<rect x="605" y="118" width="218" height="20" fill="#ECFDF5" stroke="#10B981" stroke-width="0.9" rx="4"/>
+<line x1="613" y1="128" x2="631" y2="128" stroke="#059669" stroke-width="1.8" stroke-dasharray="4,2"/>
+<text x="637" y="131.5" text-anchor="start" style="font-size:9px;font-weight:700;fill:#047857;">0% Kinetic Zero-Mixed-Patients Target</text>
+<line x1="595" y1="372" x2="1025" y2="372" stroke="#334155" stroke-width="1.4"/>
+<line x1="595" y1="112" x2="595" y2="372" stroke="#334155" stroke-width="1.4"/>
+<text x="551" y="242.0" text-anchor="middle" class="axis-label" transform="rotate(-90 551 242.0)">Mixed Predicted Cases (% — lower is better)</text>
+<rect x="613.8" y="370.6" width="32.0" height="1.5" fill="#64748B" opacity="0.88" rx="3"/>
+<line x1="629.8" y1="367.7" x2="629.8" y2="372.0" stroke="#0F172A" stroke-width="1.5"/>
+<line x1="625.8" y1="367.7" x2="633.8" y2="367.7" stroke="#0F172A" stroke-width="1.3"/>
+<line x1="625.8" y1="372.0" x2="633.8" y2="372.0" stroke="#0F172A" stroke-width="1.3"/>
+<circle cx="623.2" cy="367.7" r="3.2" fill="#3B82F6" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="629.8" cy="372.0" r="3.2" fill="#0F766E" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="636.2" cy="372.0" r="3.2" fill="#7C3AED" stroke="#FFFFFF" stroke-width="0.9"/>
+<text x="629.8" y="357.2" text-anchor="middle" class="val">1%</text>
+<rect x="651.8" y="372.0" width="32.0" height="1.5" fill="#0F766E" opacity="0.88" rx="3"/>
+<line x1="667.8" y1="372.0" x2="667.8" y2="372.0" stroke="#0F172A" stroke-width="1.5"/>
+<line x1="663.8" y1="372.0" x2="671.8" y2="372.0" stroke="#0F172A" stroke-width="1.3"/>
+<line x1="663.8" y1="372.0" x2="671.8" y2="372.0" stroke="#0F172A" stroke-width="1.3"/>
+<circle cx="661.2" cy="372.0" r="3.2" fill="#3B82F6" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="667.8" cy="372.0" r="3.2" fill="#0F766E" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="674.2" cy="372.0" r="3.2" fill="#7C3AED" stroke="#FFFFFF" stroke-width="0.9"/>
+<text x="667.8" y="361.5" text-anchor="middle" class="val">0%</text>
+<text x="648.8" y="388" text-anchor="middle" class="tick" style="font-weight:600;">Raw</text>
+<text x="648.8" y="401" text-anchor="middle" class="tick">(100% PHI)</text>
+<rect x="721.2" y="366.6" width="32.0" height="5.4" fill="#64748B" opacity="0.88" rx="3"/>
+<line x1="737.2" y1="359.4" x2="737.2" y2="372.0" stroke="#0F172A" stroke-width="1.5"/>
+<line x1="733.2" y1="359.4" x2="741.2" y2="359.4" stroke="#0F172A" stroke-width="1.3"/>
+<line x1="733.2" y1="372.0" x2="741.2" y2="372.0" stroke="#0F172A" stroke-width="1.3"/>
+<circle cx="730.8" cy="355.8" r="3.2" fill="#3B82F6" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="737.2" cy="372.0" r="3.2" fill="#0F766E" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="743.8" cy="372.0" r="3.2" fill="#7C3AED" stroke="#FFFFFF" stroke-width="0.9"/>
+<text x="737.2" y="345.2" text-anchor="middle" class="val">2%</text>
+<rect x="759.2" y="368.4" width="32.0" height="3.6" fill="#0F766E" opacity="0.88" rx="3"/>
+<line x1="775.2" y1="363.7" x2="775.2" y2="372.0" stroke="#0F172A" stroke-width="1.5"/>
+<line x1="771.2" y1="363.7" x2="779.2" y2="363.7" stroke="#0F172A" stroke-width="1.3"/>
+<line x1="771.2" y1="372.0" x2="779.2" y2="372.0" stroke="#0F172A" stroke-width="1.3"/>
+<circle cx="768.8" cy="361.2" r="3.2" fill="#3B82F6" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="775.2" cy="372.0" r="3.2" fill="#0F766E" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="781.8" cy="372.0" r="3.2" fill="#7C3AED" stroke="#FFFFFF" stroke-width="0.9"/>
+<text x="775.2" y="350.7" text-anchor="middle" class="val">1%</text>
+<text x="756.2" y="388" text-anchor="middle" class="tick" style="font-weight:600;">Find &amp; Mask</text>
+<text x="756.2" y="401" text-anchor="middle" class="tick">(NER/OCR)</text>
+<rect x="828.8" y="179.2" width="32.0" height="192.8" fill="#64748B" opacity="0.88" rx="3"/>
+<line x1="844.8" y1="161.9" x2="844.8" y2="196.9" stroke="#0F172A" stroke-width="1.5"/>
+<line x1="840.8" y1="161.9" x2="848.8" y2="161.9" stroke="#0F172A" stroke-width="1.3"/>
+<line x1="840.8" y1="196.9" x2="848.8" y2="196.9" stroke="#0F172A" stroke-width="1.3"/>
+<circle cx="838.2" cy="242.0" r="3.2" fill="#3B82F6" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="844.8" cy="145.6" r="3.2" fill="#0F766E" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="851.2" cy="149.9" r="3.2" fill="#7C3AED" stroke="#FFFFFF" stroke-width="0.9"/>
+<text x="844.8" y="135.1" text-anchor="middle" class="val">74%</text>
+<rect x="866.8" y="156.1" width="32.0" height="215.9" fill="#0F766E" opacity="0.88" rx="3"/>
+<line x1="882.8" y1="140.2" x2="882.8" y2="174.1" stroke="#0F172A" stroke-width="1.5"/>
+<line x1="878.8" y1="140.2" x2="886.8" y2="140.2" stroke="#0F172A" stroke-width="1.3"/>
+<line x1="878.8" y1="174.1" x2="886.8" y2="174.1" stroke="#0F172A" stroke-width="1.3"/>
+<circle cx="876.2" cy="159.7" r="3.2" fill="#3B82F6" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="882.8" cy="154.2" r="3.2" fill="#0F766E" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="889.2" cy="154.2" r="3.2" fill="#7C3AED" stroke="#FFFFFF" stroke-width="0.9"/>
+<text x="882.8" y="133.2" text-anchor="middle" class="val">83%</text>
+<text x="863.8" y="388" text-anchor="middle" class="tick" style="font-weight:600;">Hide-by-Default</text>
+<text x="863.8" y="401" text-anchor="middle" class="tick">(Chrome Only)</text>
+<rect x="936.2" y="369.1" width="32.0" height="2.9" fill="#64748B" opacity="0.88" rx="3"/>
+<line x1="952.2" y1="364.8" x2="952.2" y2="372.0" stroke="#0F172A" stroke-width="1.5"/>
+<line x1="948.2" y1="364.8" x2="956.2" y2="364.8" stroke="#0F172A" stroke-width="1.3"/>
+<line x1="948.2" y1="372.0" x2="956.2" y2="372.0" stroke="#0F172A" stroke-width="1.3"/>
+<circle cx="945.8" cy="363.3" r="3.2" fill="#3B82F6" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="952.2" cy="372.0" r="3.2" fill="#0F766E" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="958.8" cy="372.0" r="3.2" fill="#7C3AED" stroke="#FFFFFF" stroke-width="0.9"/>
+<text x="952.2" y="352.8" text-anchor="middle" class="val">1%</text>
+<rect x="974.2" y="372.0" width="32.0" height="1.5" fill="#0F766E" opacity="0.88" rx="3"/>
+<line x1="990.2" y1="372.0" x2="990.2" y2="372.0" stroke="#0F172A" stroke-width="1.5"/>
+<line x1="986.2" y1="372.0" x2="994.2" y2="372.0" stroke="#0F172A" stroke-width="1.3"/>
+<line x1="986.2" y1="372.0" x2="994.2" y2="372.0" stroke="#0F172A" stroke-width="1.3"/>
+<circle cx="983.8" cy="372.0" r="3.2" fill="#3B82F6" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="990.2" cy="372.0" r="3.2" fill="#0F766E" stroke="#FFFFFF" stroke-width="0.9"/>
+<circle cx="996.8" cy="372.0" r="3.2" fill="#7C3AED" stroke="#FFFFFF" stroke-width="0.9"/>
+<text x="990.2" y="361.5" text-anchor="middle" class="val">0%</text>
+<text x="971.2" y="388" text-anchor="middle" class="tick" style="font-weight:600;">Two-Path</text>
+<text x="971.2" y="401" text-anchor="middle" class="tick">(Pseudonym+Facts)</text>
+<rect x="190" y="436" width="700" height="32" fill="#F8FAFC" stroke="#E2E8F0" rx="6"/>
+<rect x="210" y="446" width="14" height="10" fill="#64748B" rx="2"/>
+<text x="230" y="455" class="legend">Flat TMI (Baseline)</text>
+<rect x="365" y="446" width="14" height="10" fill="#0F766E" rx="2"/>
+<text x="385" y="455" class="legend" style="font-weight:700;">Entity-Anchored TMI (Ours)</text>
+<circle cx="575" cy="451" r="3.8" fill="#3B82F6"/>
+<text x="583" y="455" class="legend">Flash-Lite</text>
+<circle cx="670" cy="451" r="3.8" fill="#0F766E"/>
+<text x="678" y="455" class="legend">Flash</text>
+<circle cx="765" cy="451" r="3.8" fill="#7C3AED"/>
+<text x="773" y="455" class="legend">Pro</text>
+</svg>

@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1090 395" width="1090" height="395" style="background:#FFFFFF;font-family:Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif;">
+<rect width="1090" height="395" fill="#FFFFFF"/>
+<text x="545.0" y="23.0" font-size="12.4" font-weight="bold" fill="#0F172A" text-anchor="middle">Figure 2: Fused Chunked Online-Softmax GRPO + K3 KL on NVIDIA A100-80GB (Triton CUDA, Qwen2.5-1.5B) &amp; Apple M2 Pro (C11/NEON)</text>
+<text x="220.5" y="46.0" font-size="10.8" font-weight="bold" fill="#0F172A" text-anchor="middle">(a) A100-80GB Peak Activation VRAM (V=151,936)</text>
+<rect x="68.0" y="60.0" width="305.0" height="248.0" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
+<line x1="68.0" y1="300.4" x2="373.0" y2="300.4" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="62.0" y="303.9" font-size="8.8" font-weight="normal" fill="#334155" text-anchor="end">0.1 GB</text>
+<line x1="68.0" y1="222.3" x2="373.0" y2="222.3" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="62.0" y="225.8" font-size="8.8" font-weight="normal" fill="#334155" text-anchor="end">1 GB</text>
+<line x1="68.0" y1="144.3" x2="373.0" y2="144.3" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="62.0" y="147.8" font-size="8.8" font-weight="normal" fill="#334155" text-anchor="end">10 GB</text>
+<line x1="68.0" y1="73.7" x2="373.0" y2="73.7" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="62.0" y="77.2" font-size="8.8" font-weight="normal" fill="#334155" text-anchor="end">80 GB</text>
+<line x1="68.0" y1="73.7" x2="373.0" y2="73.7" stroke="#DC2626" stroke-width="1.2" stroke-dasharray="5,3"/>
+<text x="74.0" y="69.7" font-size="8.2" font-weight="bold" fill="#DC2626" text-anchor="start">A100-80GB HBM Limit</text>
+<line x1="90.0" y1="308.0" x2="90.0" y2="312.0" stroke="#334155" stroke-width="1.0"/>
+<text x="90.0" y="324.0" font-size="9.0" font-weight="bold" fill="#334155" text-anchor="middle">1k</text>
+<line x1="142.2" y1="308.0" x2="142.2" y2="312.0" stroke="#334155" stroke-width="1.0"/>
+<text x="142.2" y="324.0" font-size="9.0" font-weight="bold" fill="#334155" text-anchor="middle">2k</text>
+<line x1="194.4" y1="308.0" x2="194.4" y2="312.0" stroke="#334155" stroke-width="1.0"/>
+<text x="194.4" y="324.0" font-size="9.0" font-weight="bold" fill="#334155" text-anchor="middle">4k</text>
+<line x1="246.6" y1="308.0" x2="246.6" y2="312.0" stroke="#334155" stroke-width="1.0"/>
+<text x="246.6" y="324.0" font-size="9.0" font-weight="bold" fill="#334155" text-anchor="middle">8k</text>
+<line x1="298.8" y1="308.0" x2="298.8" y2="312.0" stroke="#334155" stroke-width="1.0"/>
+<text x="298.8" y="324.0" font-size="9.0" font-weight="bold" fill="#334155" text-anchor="middle">16k</text>
+<line x1="351.0" y1="308.0" x2="351.0" y2="312.0" stroke="#334155" stroke-width="1.0"/>
+<text x="351.0" y="324.0" font-size="9.0" font-weight="bold" fill="#334155" text-anchor="middle">32k</text>
+<polyline fill="none" stroke="#DC2626" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="90.0,193.8 142.2,173.6 194.4,148.5 246.6,124.1 298.8,100.2"/>
+<line x1="298.8" y1="100.2" x2="351.0" y2="75.9" stroke="#DC2626" stroke-width="2.0" stroke-dasharray="3,3"/>
+<polyline fill="none" stroke="#1D4ED8" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" points="90.0,280.9 142.2,280.9 194.4,280.9 246.6,280.9 298.8,280.7 351.0,234.1"/>
+<circle cx="90.0" cy="193.8" r="3.6" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="142.2" cy="173.6" r="3.6" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="194.4" cy="148.5" r="3.6" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="246.6" cy="124.1" r="3.6" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="298.8" cy="100.2" r="3.6" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="90.0" cy="280.9" r="3.8" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="142.2" cy="280.9" r="3.8" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="194.4" cy="280.9" r="3.8" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="246.6" cy="280.9" r="3.8" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="298.8" cy="280.7" r="3.8" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="1.2"/>
+<circle cx="351.0" cy="234.1" r="3.8" fill="#1D4ED8" stroke="#FFFFFF" stroke-width="1.2"/>
+<rect x="317.0" y="65.9" width="42.0" height="16.0" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.0" rx="3"/>
+<text x="338.0" y="76.9" font-size="8.5" font-weight="bold" fill="#DC2626" text-anchor="middle">OOM!</text>
+<line x1="293.8" y1="107.2" x2="293.8" y2="273.7" stroke="#1D4ED8" stroke-width="1.2" stroke-dasharray="2,2"/>
+<text x="289.8" y="192.5" font-size="9.0" font-weight="bold" fill="#1D4ED8" text-anchor="end">205.1x lower</text>
+<text x="294.8" y="93.2" font-size="8.1" font-weight="bold" fill="#DC2626" text-anchor="end">37.54 GB</text>
+<text x="294.8" y="293.7" font-size="8.1" font-weight="bold" fill="#1D4ED8" text-anchor="end">183 MB</text>
+<text x="349.0" y="225.1" font-size="8.1" font-weight="bold" fill="#1D4ED8" text-anchor="middle">724 MB</text>
+<text x="220.5" y="342.0" font-size="9.8" font-weight="bold" fill="#0F172A" text-anchor="middle">Batch x Seq Tokens BT (D = 1,536)</text>
+<rect x="76.0" y="88.0" width="152.0" height="36.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.8" rx="4" fill-opacity="0.94"/>
+<line x1="82.0" y1="100.0" x2="98.0" y2="100.0" stroke="#DC2626" stroke-width="2.3"/>
+<text x="103.0" y="103.0" font-size="8.4" font-weight="normal" fill="#0F172A" text-anchor="start">PyTorch Materialized</text>
+<line x1="82.0" y1="114.0" x2="98.0" y2="114.0" stroke="#1D4ED8" stroke-width="2.5"/>
+<text x="103.0" y="117.0" font-size="8.4" font-weight="normal" fill="#0F172A" text-anchor="start">Triton Fused (Ours)</text>
+<text x="577.0" y="46.0" font-size="10.8" font-weight="bold" fill="#0F172A" text-anchor="middle">(b) A100-80GB Fwd+Bwd Latency (ms)</text>
+<rect x="432.0" y="60.0" width="290.0" height="248.0" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
+<line x1="432.0" y1="308.0" x2="722.0" y2="308.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="426.0" y="311.5" font-size="8.8" font-weight="normal" fill="#334155" text-anchor="end">0</text>
+<line x1="432.0" y1="256.3" x2="722.0" y2="256.3" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="426.0" y="259.8" font-size="8.8" font-weight="normal" fill="#334155" text-anchor="end">150</text>
+<line x1="432.0" y1="204.7" x2="722.0" y2="204.7" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="426.0" y="208.2" font-size="8.8" font-weight="normal" fill="#334155" text-anchor="end">300</text>
+<line x1="432.0" y1="153.0" x2="722.0" y2="153.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="426.0" y="156.5" font-size="8.8" font-weight="normal" fill="#334155" text-anchor="end">450</text>
+<line x1="432.0" y1="101.3" x2="722.0" y2="101.3" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="426.0" y="104.8" font-size="8.8" font-weight="normal" fill="#334155" text-anchor="end">600</text>
+<text x="394.0" y="184.0" font-size="9.6" font-weight="bold" fill="#0F172A" text-anchor="middle" transform="rotate(-90 394.0 184.0)">Median Fwd+Bwd (ms)</text>
+<text x="460.0" y="324.0" font-size="9.0" font-weight="bold" fill="#334155" text-anchor="middle">1k</text>
+<rect x="443.0" y="303.1" width="16.0" height="4.9" fill="#DC2626" stroke="none" stroke-width="1.0" rx="2" fill-opacity="0.82"/>
+<rect x="461.0" y="301.0" width="16.0" height="7.0" fill="#1D4ED8" stroke="none" stroke-width="1.0" rx="2" fill-opacity="0.9"/>
+<text x="506.0" y="324.0" font-size="9.0" font-weight="bold" fill="#334155" text-anchor="middle">2k</text>
+<rect x="489.0" y="298.3" width="16.0" height="9.7" fill="#DC2626" stroke="none" stroke-width="1.0" rx="2" fill-opacity="0.82"/>
+<rect x="507.0" y="294.4" width="16.0" height="13.6" fill="#1D4ED8" stroke="none" stroke-width="1.0" rx="2" fill-opacity="0.9"/>
+<text x="552.0" y="324.0" font-size="9.0" font-weight="bold" fill="#334155" text-anchor="middle">4k</text>
+<rect x="535.0" y="288.8" width="16.0" height="19.2" fill="#DC2626" stroke="none" stroke-width="1.0" rx="2" fill-opacity="0.82"/>
+<rect x="553.0" y="280.8" width="16.0" height="27.2" fill="#1D4ED8" stroke="none" stroke-width="1.0" rx="2" fill-opacity="0.9"/>
+<text x="561.0" y="276.8" font-size="7.6" font-weight="bold" fill="#1D4ED8" text-anchor="middle">79</text>
+<text x="543.0" y="284.8" font-size="7.6" font-weight="normal" fill="#DC2626" text-anchor="middle">56</text>
+<text x="598.0" y="324.0" font-size="9.0" font-weight="bold" fill="#334155" text-anchor="middle">8k</text>
+<rect x="581.0" y="269.6" width="16.0" height="38.4" fill="#DC2626" stroke="none" stroke-width="1.0" rx="2" fill-opacity="0.82"/>
+<rect x="599.0" y="253.8" width="16.0" height="54.2" fill="#1D4ED8" stroke="none" stroke-width="1.0" rx="2" fill-opacity="0.9"/>
+<text x="607.0" y="249.8" font-size="7.6" font-weight="bold" fill="#1D4ED8" text-anchor="middle">157</text>
+<text x="589.0" y="265.6" font-size="7.6" font-weight="normal" fill="#DC2626" text-anchor="middle">111</text>
+<text x="644.0" y="324.0" font-size="9.0" font-weight="bold" fill="#334155" text-anchor="middle">16k</text>
+<rect x="627.0" y="231.0" width="16.0" height="77.0" fill="#DC2626" stroke="none" stroke-width="1.0" rx="2" fill-opacity="0.82"/>
+<rect x="645.0" y="199.8" width="16.0" height="108.2" fill="#1D4ED8" stroke="none" stroke-width="1.0" rx="2" fill-opacity="0.9"/>
+<text x="653.0" y="195.8" font-size="7.6" font-weight="bold" fill="#1D4ED8" text-anchor="middle">314</text>
+<text x="635.0" y="227.0" font-size="7.6" font-weight="normal" fill="#DC2626" text-anchor="middle">223</text>
+<text x="690.0" y="324.0" font-size="9.0" font-weight="bold" fill="#334155" text-anchor="middle">32k</text>
+<rect x="673.0" y="282.0" width="16.0" height="26.0" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.0" rx="2"/>
+<text x="681.0" y="277.0" font-size="7.6" font-weight="bold" fill="#DC2626" text-anchor="middle">OOM</text>
+<rect x="691.0" y="92.5" width="16.0" height="215.5" fill="#1D4ED8" stroke="none" stroke-width="1.0" rx="2" fill-opacity="0.9"/>
+<text x="699.0" y="88.5" font-size="7.8" font-weight="bold" fill="#1D4ED8" text-anchor="middle">626</text>
+<text x="577.0" y="342.0" font-size="9.6" font-weight="bold" fill="#0F172A" text-anchor="middle">Batch x Seq Tokens BT (0.71x time; zero OOM)</text>
+<rect x="440.0" y="68.0" width="178.0" height="36.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.8" rx="4" fill-opacity="0.94"/>
+<rect x="446.0" y="74.0" width="10.0" height="8.0" fill="#DC2626" stroke="none" stroke-width="1.0" fill-opacity="0.82"/>
+<text x="460.0" y="81.0" font-size="8.2" font-weight="normal" fill="#0F172A" text-anchor="start">Materialized (OOM @ 32k)</text>
+<rect x="446.0" y="88.0" width="10.0" height="8.0" fill="#1D4ED8" stroke="none" stroke-width="1.0" fill-opacity="0.9"/>
+<text x="460.0" y="95.0" font-size="8.2" font-weight="normal" fill="#0F172A" text-anchor="start">Triton Fused (chunked bwd)</text>
+<text x="919.5" y="46.0" font-size="10.6" font-weight="bold" fill="#0F172A" text-anchor="middle">(c) M2 Pro C11/NEON Apples-to-Apples (T=1024)</text>
+<rect x="782.0" y="60.0" width="275.0" height="248.0" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
+<line x1="782.0" y1="308.0" x2="1057.0" y2="308.0" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="777.0" y="311.5" font-size="8.4" font-weight="normal" fill="#1D4ED8" text-anchor="end">100x</text>
+<line x1="782.0" y1="212.7" x2="1057.0" y2="212.7" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="777.0" y="216.2" font-size="8.4" font-weight="normal" fill="#1D4ED8" text-anchor="end">1,000x</text>
+<line x1="782.0" y1="117.4" x2="1057.0" y2="117.4" stroke="#E2E8F0" stroke-width="1.0"/>
+<text x="777.0" y="120.9" font-size="8.4" font-weight="normal" fill="#1D4ED8" text-anchor="end">10,000x</text>
+<text x="736.0" y="184.0" font-size="9.0" font-weight="bold" fill="#1D4ED8" text-anchor="middle" transform="rotate(-90 736.0 184.0)">Scratch Reduction (bars)</text>
+<text x="1062.0" y="311.5" font-size="8.2" font-weight="normal" fill="#059669" text-anchor="start">1.00x</text>
+<text x="1062.0" y="228.8" font-size="8.2" font-weight="normal" fill="#059669" text-anchor="start">1.04x</text>
+<text x="1062.0" y="146.2" font-size="8.2" font-weight="normal" fill="#059669" text-anchor="start">1.08x</text>
+<text x="1062.0" y="63.5" font-size="8.2" font-weight="normal" fill="#059669" text-anchor="start">1.12x</text>
+<text x="824.0" y="324.0" font-size="9.0" font-weight="bold" fill="#334155" text-anchor="middle">V=4k</text>
+<rect x="807.0" y="221.3" width="34.0" height="86.7" fill="#1D4ED8" stroke="#1D4ED8" stroke-width="1.2" rx="2" fill-opacity="0.28"/>
+<text x="824.0" y="217.3" font-size="7.8" font-weight="bold" fill="#1D4ED8" text-anchor="middle">812x</text>
+<text x="888.0" y="324.0" font-size="9.0" font-weight="bold" fill="#334155" text-anchor="middle">V=16k</text>
+<rect x="871.0" y="164.0" width="34.0" height="144.0" fill="#1D4ED8" stroke="#1D4ED8" stroke-width="1.2" rx="2" fill-opacity="0.28"/>
+<text x="888.0" y="160.0" font-size="7.8" font-weight="bold" fill="#1D4ED8" text-anchor="middle">3,246x</text>
+<text x="952.0" y="324.0" font-size="9.0" font-weight="bold" fill="#334155" text-anchor="middle">V=32k</text>
+<rect x="935.0" y="135.3" width="34.0" height="172.7" fill="#1D4ED8" stroke="#1D4ED8" stroke-width="1.2" rx="2" fill-opacity="0.28"/>
+<text x="952.0" y="131.3" font-size="7.8" font-weight="bold" fill="#1D4ED8" text-anchor="middle">6,493x</text>
+<text x="1016.0" y="324.0" font-size="9.0" font-weight="bold" fill="#334155" text-anchor="middle">V=64k</text>
+<rect x="999.0" y="106.6" width="34.0" height="201.4" fill="#1D4ED8" stroke="#1D4ED8" stroke-width="1.2" rx="2" fill-opacity="0.28"/>
+<text x="1016.0" y="102.6" font-size="7.8" font-weight="bold" fill="#1D4ED8" text-anchor="middle">12,985x</text>
+<polyline fill="none" stroke="#059669" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round" points="824.0,275.3 888.0,257.6 952.0,231.9 1016.0,129.6"/>
+<circle cx="824.0" cy="275.3" r="3.8" fill="#059669" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="824.0" y="266.3" font-size="8.0" font-weight="bold" fill="#059669" text-anchor="middle">1.016x</text>
+<circle cx="888.0" cy="257.6" r="3.8" fill="#059669" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="888.0" y="248.6" font-size="8.0" font-weight="bold" fill="#059669" text-anchor="middle">1.024x</text>
+<circle cx="952.0" cy="231.9" r="3.8" fill="#059669" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="952.0" y="245.9" font-size="8.0" font-weight="bold" fill="#059669" text-anchor="middle">1.037x</text>
+<circle cx="1016.0" cy="129.6" r="3.8" fill="#059669" stroke="#FFFFFF" stroke-width="1.2"/>
+<text x="1016.0" y="120.6" font-size="8.0" font-weight="bold" fill="#059669" text-anchor="middle">1.086x</text>
+<text x="919.5" y="342.0" font-size="9.4" font-weight="bold" fill="#0F172A" text-anchor="middle">Vocab V (both kernels use neon_dot4_128)</text>
+<rect x="790.0" y="68.0" width="166.0" height="36.0" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="0.8" rx="4" fill-opacity="0.94"/>
+<rect x="796.0" y="74.0" width="10.0" height="8.0" fill="#1D4ED8" stroke="#1D4ED8" stroke-width="1.0" fill-opacity="0.35"/>
+<text x="810.0" y="81.0" font-size="8.0" font-weight="normal" fill="#0F172A" text-anchor="start">Scratch Red. (512MB-&gt;40KB)</text>
+<line x1="796.0" y1="92.0" x2="807.0" y2="92.0" stroke="#059669" stroke-width="2.3"/>
+<text x="810.0" y="95.0" font-size="8.0" font-weight="normal" fill="#0F172A" text-anchor="start">Pure Mem-Hierarchy Speedup</text>
+<text x="545.0" y="385.0" font-size="8.6" font-weight="normal" fill="#64748B" text-anchor="middle">A100-SXM4-80GB Triton QC (V=151,936, D=1,536): max |dlogp|=3.81e-06, max |dH|=5.30e-09, max |dW|=7.45e-08.</text>
+</svg>

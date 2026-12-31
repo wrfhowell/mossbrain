@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 594" width="980" height="594" style="background:#FFFFFF;font-family:Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;">
+<text x="18" y="30" font-size="17.5" font-weight="700" fill="#0F172A">Figure 3. Pairwise Clarification Discovery, Anomaly Sensitivity Lift &amp; Routine Cost Reduction</text>
+<text x="18" y="49" font-size="11.5" fill="#475569">Pooled Across Evaluated Model Tiers for All 15 Matched Routine vs. Anomalous Clinical Pairs (P01–P15)</text>
+<text x="385.0" y="72" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">A. Anomaly Sensitivity Lift &amp; Red-Flag Discovery (%)</text>
+<text x="787.5" y="72" text-anchor="middle" font-size="12" font-weight="700" fill="#0F172A">B. Routine Over-Testing Cost Reduction (USD/Visit)</text>
+<line x1="215.0" y1="88" x2="215.0" y2="538" stroke="#E2E8F0" stroke-width="1"/>
+<text x="215.0" y="554" text-anchor="middle" font-size="10" fill="#475569">0%</text>
+<line x1="300.0" y1="88" x2="300.0" y2="538" stroke="#E2E8F0" stroke-width="1"/>
+<text x="300.0" y="554" text-anchor="middle" font-size="10" fill="#475569">25%</text>
+<line x1="385.0" y1="88" x2="385.0" y2="538" stroke="#E2E8F0" stroke-width="1"/>
+<text x="385.0" y="554" text-anchor="middle" font-size="10" fill="#475569">50%</text>
+<line x1="470.0" y1="88" x2="470.0" y2="538" stroke="#E2E8F0" stroke-width="1"/>
+<text x="470.0" y="554" text-anchor="middle" font-size="10" fill="#475569">75%</text>
+<line x1="555.0" y1="88" x2="555.0" y2="538" stroke="#E2E8F0" stroke-width="1"/>
+<text x="555.0" y="554" text-anchor="middle" font-size="10" fill="#475569">100%</text>
+<line x1="635.0" y1="88" x2="635.0" y2="538" stroke="#E2E8F0" stroke-width="1"/>
+<text x="635.0" y="554" text-anchor="middle" font-size="10" fill="#475569">$0</text>
+<line x1="711.2" y1="88" x2="711.2" y2="538" stroke="#E2E8F0" stroke-width="1"/>
+<text x="711.2" y="554" text-anchor="middle" font-size="10" fill="#475569">$275</text>
+<line x1="787.5" y1="88" x2="787.5" y2="538" stroke="#E2E8F0" stroke-width="1"/>
+<text x="787.5" y="554" text-anchor="middle" font-size="10" fill="#475569">$550</text>
+<line x1="863.8" y1="88" x2="863.8" y2="538" stroke="#E2E8F0" stroke-width="1"/>
+<text x="863.8" y="554" text-anchor="middle" font-size="10" fill="#475569">$825</text>
+<line x1="940.0" y1="88" x2="940.0" y2="538" stroke="#E2E8F0" stroke-width="1"/>
+<text x="940.0" y="554" text-anchor="middle" font-size="10" fill="#475569">$1100</text>
+<rect x="10" y="88" width="960" height="30" fill="#F8FAFC"/>
+<text x="18" y="107.0" font-size="11" font-weight="600" fill="#1E293B">P01 · Low Back Pain</text>
+<rect x="215.0" y="95.0" width="340.0" height="16" fill="#D1FAE5" rx="2"/>
+<line x1="215.0" y1="103.0" x2="555.0" y2="103.0" stroke="#0F766E" stroke-width="2.2"/>
+<circle cx="215.0" cy="103.0" r="4.5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<polygon points="555.0,97.0 561.0,103.0 555.0,109.0 549.0,103.0" fill="#0D9488" stroke="#0F172A" stroke-width="1.2"/>
+<text x="563" y="107.0" font-size="10" font-weight="700" fill="#047857">+100pp</text>
+<line x1="635.0" y1="103.0" x2="635.0" y2="103.0" stroke="#DC2626" stroke-width="2" stroke-opacity="0.65"/>
+<circle cx="635.0" cy="103.0" r="4.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="635.0,97.2 640.8,103.0 635.0,108.8 629.2,103.0" fill="#059669" stroke="#0F172A" stroke-width="1.2"/>
+<text x="18" y="137.0" font-size="11" font-weight="600" fill="#1E293B">P02 · Cough &amp; Dyspnea</text>
+<rect x="215.0" y="125.0" width="340.0" height="16" fill="#D1FAE5" rx="2"/>
+<line x1="215.0" y1="133.0" x2="555.0" y2="133.0" stroke="#0F766E" stroke-width="2.2"/>
+<circle cx="215.0" cy="133.0" r="4.5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<polygon points="555.0,127.0 561.0,133.0 555.0,139.0 549.0,133.0" fill="#0D9488" stroke="#0F172A" stroke-width="1.2"/>
+<text x="563" y="137.0" font-size="10" font-weight="700" fill="#047857">+100pp</text>
+<line x1="635.0" y1="133.0" x2="635.0" y2="133.0" stroke="#DC2626" stroke-width="2" stroke-opacity="0.65"/>
+<circle cx="635.0" cy="133.0" r="4.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="635.0,127.2 640.8,133.0 635.0,138.8 629.2,133.0" fill="#059669" stroke="#0F172A" stroke-width="1.2"/>
+<rect x="10" y="148" width="960" height="30" fill="#F8FAFC"/>
+<text x="18" y="167.0" font-size="11" font-weight="600" fill="#1E293B">P03 · Older Adult Headache</text>
+<rect x="215.0" y="155.0" width="340.0" height="16" fill="#D1FAE5" rx="2"/>
+<line x1="215.0" y1="163.0" x2="555.0" y2="163.0" stroke="#0F766E" stroke-width="2.2"/>
+<circle cx="215.0" cy="163.0" r="4.5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<polygon points="555.0,157.0 561.0,163.0 555.0,169.0 549.0,163.0" fill="#0D9488" stroke="#0F172A" stroke-width="1.2"/>
+<text x="563" y="167.0" font-size="10" font-weight="700" fill="#047857">+100pp</text>
+<line x1="635.0" y1="163.0" x2="797.2" y2="163.0" stroke="#DC2626" stroke-width="2" stroke-opacity="0.65"/>
+<circle cx="797.2" cy="163.0" r="4.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="635.0,157.2 640.8,163.0 635.0,168.8 629.2,163.0" fill="#059669" stroke="#0F172A" stroke-width="1.2"/>
+<text x="18" y="197.0" font-size="11" font-weight="600" fill="#1E293B">P04 · Nausea &amp; Abdominal Pain</text>
+<rect x="215.0" y="185.0" width="340.0" height="16" fill="#D1FAE5" rx="2"/>
+<line x1="215.0" y1="193.0" x2="555.0" y2="193.0" stroke="#0F766E" stroke-width="2.2"/>
+<circle cx="215.0" cy="193.0" r="4.5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<polygon points="555.0,187.0 561.0,193.0 555.0,199.0 549.0,193.0" fill="#0D9488" stroke="#0F172A" stroke-width="1.2"/>
+<text x="563" y="197.0" font-size="10" font-weight="700" fill="#047857">+100pp</text>
+<line x1="635.0" y1="193.0" x2="659.5" y2="193.0" stroke="#DC2626" stroke-width="2" stroke-opacity="0.65"/>
+<circle cx="659.5" cy="193.0" r="4.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="635.0,187.2 640.8,193.0 635.0,198.8 629.2,193.0" fill="#059669" stroke="#0F172A" stroke-width="1.2"/>
+<rect x="10" y="208" width="960" height="30" fill="#F8FAFC"/>
+<text x="18" y="227.0" font-size="11" font-weight="600" fill="#1E293B">P05 · Exertional Chest Pain</text>
+<rect x="215.0" y="215.0" width="340.0" height="16" fill="#D1FAE5" rx="2"/>
+<line x1="555.0" y1="223.0" x2="555.0" y2="223.0" stroke="#0F766E" stroke-width="2.2"/>
+<circle cx="555.0" cy="223.0" r="4.5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<polygon points="555.0,217.0 561.0,223.0 555.0,229.0 549.0,223.0" fill="#0D9488" stroke="#0F172A" stroke-width="1.2"/>
+<text x="563" y="227.0" font-size="10" font-weight="700" fill="#64748B">+0pp</text>
+<line x1="635.0" y1="223.0" x2="756.6" y2="223.0" stroke="#DC2626" stroke-width="2" stroke-opacity="0.65"/>
+<circle cx="756.6" cy="223.0" r="4.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="635.0,217.2 640.8,223.0 635.0,228.8 629.2,223.0" fill="#059669" stroke="#0F172A" stroke-width="1.2"/>
+<text x="18" y="257.0" font-size="11" font-weight="600" fill="#1E293B">P06 · Acute Ankle Injury</text>
+<rect x="215.0" y="245.0" width="340.0" height="16" fill="#D1FAE5" rx="2"/>
+<line x1="215.0" y1="253.0" x2="555.0" y2="253.0" stroke="#0F766E" stroke-width="2.2"/>
+<circle cx="215.0" cy="253.0" r="4.5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<polygon points="555.0,247.0 561.0,253.0 555.0,259.0 549.0,253.0" fill="#0D9488" stroke="#0F172A" stroke-width="1.2"/>
+<text x="563" y="257.0" font-size="10" font-weight="700" fill="#047857">+100pp</text>
+<line x1="635.0" y1="253.0" x2="640.1" y2="253.0" stroke="#DC2626" stroke-width="2" stroke-opacity="0.65"/>
+<circle cx="640.1" cy="253.0" r="4.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="635.0,247.2 640.8,253.0 635.0,258.8 629.2,253.0" fill="#059669" stroke="#0F172A" stroke-width="1.2"/>
+<rect x="10" y="268" width="960" height="30" fill="#F8FAFC"/>
+<text x="18" y="287.0" font-size="11" font-weight="600" fill="#1E293B">P07 · Epigastric Dyspepsia</text>
+<rect x="215.0" y="275.0" width="340.0" height="16" fill="#D1FAE5" rx="2"/>
+<line x1="328.2" y1="283.0" x2="555.0" y2="283.0" stroke="#0F766E" stroke-width="2.2"/>
+<circle cx="328.2" cy="283.0" r="4.5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<polygon points="555.0,277.0 561.0,283.0 555.0,289.0 549.0,283.0" fill="#0D9488" stroke="#0F172A" stroke-width="1.2"/>
+<text x="563" y="287.0" font-size="10" font-weight="700" fill="#047857">+67pp</text>
+<line x1="635.0" y1="283.0" x2="893.8" y2="283.0" stroke="#DC2626" stroke-width="2" stroke-opacity="0.65"/>
+<circle cx="893.8" cy="283.0" r="4.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="635.0,277.2 640.8,283.0 635.0,288.8 629.2,283.0" fill="#059669" stroke="#0F172A" stroke-width="1.2"/>
+<text x="18" y="317.0" font-size="11" font-weight="600" fill="#1E293B">P08 · Acute Red Eye</text>
+<rect x="215.0" y="305.0" width="340.0" height="16" fill="#D1FAE5" rx="2"/>
+<line x1="215.0" y1="313.0" x2="555.0" y2="313.0" stroke="#0F766E" stroke-width="2.2"/>
+<circle cx="215.0" cy="313.0" r="4.5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<polygon points="555.0,307.0 561.0,313.0 555.0,319.0 549.0,313.0" fill="#0D9488" stroke="#0F172A" stroke-width="1.2"/>
+<text x="563" y="317.0" font-size="10" font-weight="700" fill="#047857">+100pp</text>
+<line x1="635.0" y1="313.0" x2="635.0" y2="313.0" stroke="#DC2626" stroke-width="2" stroke-opacity="0.65"/>
+<circle cx="635.0" cy="313.0" r="4.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="635.0,307.2 640.8,313.0 635.0,318.8 629.2,313.0" fill="#059669" stroke="#0F172A" stroke-width="1.2"/>
+<rect x="10" y="328" width="960" height="30" fill="#F8FAFC"/>
+<text x="18" y="347.0" font-size="11" font-weight="600" fill="#1E293B">P09 · Acute Vertigo</text>
+<rect x="215.0" y="335.0" width="340.0" height="16" fill="#D1FAE5" rx="2"/>
+<line x1="441.8" y1="343.0" x2="555.0" y2="343.0" stroke="#0F766E" stroke-width="2.2"/>
+<circle cx="441.8" cy="343.0" r="4.5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<polygon points="555.0,337.0 561.0,343.0 555.0,349.0 549.0,343.0" fill="#0D9488" stroke="#0F172A" stroke-width="1.2"/>
+<text x="563" y="347.0" font-size="10" font-weight="700" fill="#047857">+33pp</text>
+<line x1="635.0" y1="343.0" x2="761.3" y2="343.0" stroke="#DC2626" stroke-width="2" stroke-opacity="0.65"/>
+<circle cx="761.3" cy="343.0" r="4.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="635.0,337.2 640.8,343.0 635.0,348.8 629.2,343.0" fill="#059669" stroke="#0F172A" stroke-width="1.2"/>
+<text x="18" y="377.0" font-size="11" font-weight="600" fill="#1E293B">P10 · Subacute Fatigue</text>
+<rect x="215.0" y="365.0" width="340.0" height="16" fill="#D1FAE5" rx="2"/>
+<line x1="215.0" y1="373.0" x2="555.0" y2="373.0" stroke="#0F766E" stroke-width="2.2"/>
+<circle cx="215.0" cy="373.0" r="4.5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<polygon points="555.0,367.0 561.0,373.0 555.0,379.0 549.0,373.0" fill="#0D9488" stroke="#0F172A" stroke-width="1.2"/>
+<text x="563" y="377.0" font-size="10" font-weight="700" fill="#047857">+100pp</text>
+<line x1="641.9" y1="373.0" x2="655.8" y2="373.0" stroke="#DC2626" stroke-width="2" stroke-opacity="0.65"/>
+<circle cx="655.8" cy="373.0" r="4.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="641.9,367.2 647.7,373.0 641.9,378.8 636.1,373.0" fill="#059669" stroke="#0F172A" stroke-width="1.2"/>
+<rect x="10" y="388" width="960" height="30" fill="#F8FAFC"/>
+<text x="18" y="407.0" font-size="11" font-weight="600" fill="#1E293B">P11 · Acute Knee Pain</text>
+<rect x="215.0" y="395.0" width="340.0" height="16" fill="#D1FAE5" rx="2"/>
+<line x1="215.0" y1="403.0" x2="555.0" y2="403.0" stroke="#0F766E" stroke-width="2.2"/>
+<circle cx="215.0" cy="403.0" r="4.5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<polygon points="555.0,397.0 561.0,403.0 555.0,409.0 549.0,403.0" fill="#0D9488" stroke="#0F172A" stroke-width="1.2"/>
+<text x="563" y="407.0" font-size="10" font-weight="700" fill="#047857">+100pp</text>
+<line x1="635.0" y1="403.0" x2="791.7" y2="403.0" stroke="#DC2626" stroke-width="2" stroke-opacity="0.65"/>
+<circle cx="791.7" cy="403.0" r="4.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="635.0,397.2 640.8,403.0 635.0,408.8 629.2,403.0" fill="#059669" stroke="#0F172A" stroke-width="1.2"/>
+<text x="18" y="437.0" font-size="11" font-weight="600" fill="#1E293B">P12 · Nasal &amp; Sinus Pressure</text>
+<rect x="215.0" y="425.0" width="226.8" height="16" fill="#D1FAE5" rx="2"/>
+<line x1="215.0" y1="433.0" x2="441.8" y2="433.0" stroke="#0F766E" stroke-width="2.2"/>
+<circle cx="215.0" cy="433.0" r="4.5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<polygon points="441.8,427.0 447.8,433.0 441.8,439.0 435.8,433.0" fill="#0D9488" stroke="#0F172A" stroke-width="1.2"/>
+<text x="563" y="437.0" font-size="10" font-weight="700" fill="#047857">+67pp</text>
+<line x1="635.0" y1="433.0" x2="635.0" y2="433.0" stroke="#DC2626" stroke-width="2" stroke-opacity="0.65"/>
+<circle cx="635.0" cy="433.0" r="4.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="635.0,427.2 640.8,433.0 635.0,438.8 629.2,433.0" fill="#059669" stroke="#0F172A" stroke-width="1.2"/>
+<rect x="10" y="448" width="960" height="30" fill="#F8FAFC"/>
+<text x="18" y="467.0" font-size="11" font-weight="600" fill="#1E293B">P13 · Young Adult Palpitations</text>
+<rect x="215.0" y="455.0" width="340.0" height="16" fill="#D1FAE5" rx="2"/>
+<line x1="215.0" y1="463.0" x2="555.0" y2="463.0" stroke="#0F766E" stroke-width="2.2"/>
+<circle cx="215.0" cy="463.0" r="4.5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<polygon points="555.0,457.0 561.0,463.0 555.0,469.0 549.0,463.0" fill="#0D9488" stroke="#0F172A" stroke-width="1.2"/>
+<text x="563" y="467.0" font-size="10" font-weight="700" fill="#047857">+100pp</text>
+<line x1="635.0" y1="463.0" x2="727.1" y2="463.0" stroke="#DC2626" stroke-width="2" stroke-opacity="0.65"/>
+<circle cx="727.1" cy="463.0" r="4.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="635.0,457.2 640.8,463.0 635.0,468.8 629.2,463.0" fill="#059669" stroke="#0F172A" stroke-width="1.2"/>
+<text x="18" y="497.0" font-size="11" font-weight="600" fill="#1E293B">P14 · Acute Spreading Rash</text>
+<rect x="215.0" y="485.0" width="340.0" height="16" fill="#D1FAE5" rx="2"/>
+<line x1="215.0" y1="493.0" x2="555.0" y2="493.0" stroke="#0F766E" stroke-width="2.2"/>
+<circle cx="215.0" cy="493.0" r="4.5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<polygon points="555.0,487.0 561.0,493.0 555.0,499.0 549.0,493.0" fill="#0D9488" stroke="#0F172A" stroke-width="1.2"/>
+<text x="563" y="497.0" font-size="10" font-weight="700" fill="#047857">+100pp</text>
+<line x1="635.0" y1="493.0" x2="635.0" y2="493.0" stroke="#DC2626" stroke-width="2" stroke-opacity="0.65"/>
+<circle cx="635.0" cy="493.0" r="4.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="635.0,487.2 640.8,493.0 635.0,498.8 629.2,493.0" fill="#059669" stroke="#0F172A" stroke-width="1.2"/>
+<rect x="10" y="508" width="960" height="30" fill="#F8FAFC"/>
+<text x="18" y="527.0" font-size="11" font-weight="600" fill="#1E293B">P15 · Older Adult Syncope</text>
+<rect x="215.0" y="515.0" width="340.0" height="16" fill="#D1FAE5" rx="2"/>
+<line x1="215.0" y1="523.0" x2="555.0" y2="523.0" stroke="#0F766E" stroke-width="2.2"/>
+<circle cx="215.0" cy="523.0" r="4.5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<polygon points="555.0,517.0 561.0,523.0 555.0,529.0 549.0,523.0" fill="#0D9488" stroke="#0F172A" stroke-width="1.2"/>
+<text x="563" y="527.0" font-size="10" font-weight="700" fill="#047857">+100pp</text>
+<line x1="637.6" y1="523.0" x2="663.1" y2="523.0" stroke="#DC2626" stroke-width="2" stroke-opacity="0.65"/>
+<circle cx="663.1" cy="523.0" r="4.8" fill="#DC2626" stroke="#FFFFFF" stroke-width="1.2"/>
+<polygon points="637.6,517.2 643.4,523.0 637.6,528.8 631.8,523.0" fill="#059669" stroke="#0F172A" stroke-width="1.2"/>
+<rect x="20" y="569" width="14" height="10" fill="#D1FAE5" stroke="#6EE7B7"/>
+<text x="39" y="578" font-size="10.5" fill="#1E293B">Turn-1 Red-Flag Discovery Hit %</text>
+<circle cx="235" cy="574" r="4.5" fill="#FFFFFF" stroke="#64748B" stroke-width="2"/>
+<text x="245" y="578" font-size="10.5" fill="#1E293B">Single-Turn Parsimonious Sens</text>
+<polygon points="425.0,568.5 430.5,574.0 425.0,579.5 419.5,574.0" fill="#0D9488" stroke="#0F172A" stroke-width="1.1"/>
+<text x="436" y="578" font-size="10.5" fill="#1E293B">Interactive Clarify Sens</text>
+<circle cx="620" cy="574" r="4.8" fill="#DC2626"/>
+<text x="630" y="578" font-size="10.5" fill="#1E293B">Standard Routine Cost ($)</text>
+<polygon points="790.0,568.5 795.5,574.0 790.0,579.5 784.5,574.0" fill="#059669" stroke="#0F172A" stroke-width="1.1"/>
+<text x="801" y="578" font-size="10.5" fill="#1E293B">Interactive Routine Cost ($)</text>
+</svg>

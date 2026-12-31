@@ -5,12 +5,21 @@ import { AuthProvider } from "./context/AuthContext";
 import { PAGES } from "./lib/pages";
 import BlankPage from "./pages/BlankPage";
 import CanadaPage from "./pages/CanadaPage";
+import ClinicalSafetyBrakesPage from "./pages/ClinicalSafetyBrakesPage";
+import ClinicalWeightPRsPage from "./pages/ClinicalWeightPRsPage";
+import ClinicalTheoryPage from "./pages/ClinicalTheoryPage";
+import ClinicalValueFrontierPage from "./pages/ClinicalValueFrontierPage";
 import ContactPage from "./pages/ContactPage";
 import DesignPage from "./pages/DesignPage";
 import EntryPage from "./pages/EntryPage";
+import FusedGrpoPage from "./pages/FusedGrpoPage";
 import HomePage from "./pages/HomePage";
+import InterleavedTmiPage from "./pages/InterleavedTmiPage";
 import MountainsPage from "./pages/MountainsPage";
+import ProcessTracePage from "./pages/ProcessTracePage";
 import ProjectsPage from "./pages/ProjectsPage";
+import ResearchPage from "./pages/ResearchPage";
+import RuralCanPage from "./pages/RuralCanPage";
 import TeamsPage from "./pages/TeamsPage";
 import ThoughtsPage from "./pages/ThoughtsPage";
 
@@ -43,7 +52,15 @@ export default function App() {
           <Route path="/mountains" element={<MountainsPage />} />
           <Route path="/mountains/climbing" element={<BlankPage />} />
           <Route path="/mountains/rescues" element={<BlankPage />} />
-          <Route path="/research" element={<BlankPage message="coming soon..." />} />
+          <Route path="/research" element={<ResearchPage />} />
+          <Route path="/research/clinical-weight-prs" element={<ClinicalWeightPRsPage />} />
+          <Route path="/research/clinical-safety-brakes" element={<ClinicalSafetyBrakesPage />} />
+          <Route path="/research/clinical-theory-building" element={<ClinicalTheoryPage />} />
+          <Route path="/research/ruralcan-liveops" element={<RuralCanPage />} />
+          <Route path="/research/clinical-value-frontier" element={<ClinicalValueFrontierPage />} />
+          <Route path="/research/interleaved-tmi-deid" element={<InterleavedTmiPage />} />
+          <Route path="/research/process-trace-multilingual" element={<ProcessTracePage />} />
+          <Route path="/research/fused-grpo-systems" element={<FusedGrpoPage />} />
           {PAGES.filter((p) => !BUILT.has(p.path)).map((p) => (
             <Route key={p.path} path={p.path} element={<BlankPage />} />
           ))}
