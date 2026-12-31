@@ -1,16 +1,26 @@
 import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
 import DeidFigure from "../components/figures/DeidFigure";
+import FrontierFigure from "../components/figures/FrontierFigure";
 import SimFigure from "../components/figures/SimFigure";
 
-const PROJECTS: { repo: string; caption: string; figure: ReactNode }[] = [
+const PROJECTS: { title: string; href: string; internal?: boolean; caption: string; figure: ReactNode }[] = [
   {
-    repo: "https://github.com/wrfhowell/3d-vehicle-simulation-player",
+    title: "clinical-value-frontier (ValFrontier-v1)",
+    href: "/research/clinical-value-frontier",
+    internal: true,
+    caption: "Matched look-alike clinical pairs demonstrating 99.0% routine cost reduction and 17.8% → 97.8% anomaly sensitivity via 3-turn active clarification.",
+    figure: <FrontierFigure />,
+  },
+  {
+    title: "3d-vehicle-simulation-player",
+    href: "https://github.com/wrfhowell/3d-vehicle-simulation-player",
     caption: "3D vehicle simulation for autonomy.",
     figure: <SimFigure />,
   },
   {
-    repo: "https://github.com/wrfhowell/automatic-speech-recognition-service",
+    title: "automatic-speech-recognition-service",
+    href: "https://github.com/wrfhowell/automatic-speech-recognition-service",
     caption: "Tiny BERT deidentification encoder.",
     figure: <DeidFigure />,
   },
@@ -18,16 +28,22 @@ const PROJECTS: { repo: string; caption: string; figure: ReactNode }[] = [
 
 export default function ProjectsPage() {
   return (
-    <main className="mx-auto max-w-[650px] px-4 pt-10 pb-24">
+    <main className="max-w-[680px] px-4 sm:px-8 pt-10 pb-24 text-left">
       <p>
         <Link to="/">← home</Link>
       </p>
       {PROJECTS.map((p) => (
-        <section key={p.repo} className="mt-[1.45em]">
+        <section key={p.href} className="mt-[1.45em]">
           <p>
-            <a href={p.repo} target="_blank" rel="noreferrer" className="visited:text-link">
-              {p.repo.split("/").pop()}
-            </a>
+            {p.internal ? (
+              <Link to={p.href} className="visited:text-link">
+                {p.title}
+              </Link>
+            ) : (
+              <a href={p.href} target="_blank" rel="noreferrer" className="visited:text-link">
+                {p.title}
+              </a>
+            )}
           </p>
           <p>{p.caption}</p>
           {/* One cell of the three-up grid so panels match the homepage figures */}

@@ -5,12 +5,14 @@ import { AuthProvider } from "./context/AuthContext";
 import { PAGES } from "./lib/pages";
 import BlankPage from "./pages/BlankPage";
 import CanadaPage from "./pages/CanadaPage";
+import ClinicalValueFrontierPage from "./pages/ClinicalValueFrontierPage";
 import ContactPage from "./pages/ContactPage";
 import DesignPage from "./pages/DesignPage";
 import EntryPage from "./pages/EntryPage";
 import HomePage from "./pages/HomePage";
 import MountainsPage from "./pages/MountainsPage";
 import ProjectsPage from "./pages/ProjectsPage";
+import ResearchPage from "./pages/ResearchPage";
 import TeamsPage from "./pages/TeamsPage";
 import ThoughtsPage from "./pages/ThoughtsPage";
 
@@ -43,7 +45,8 @@ export default function App() {
           <Route path="/mountains" element={<MountainsPage />} />
           <Route path="/mountains/climbing" element={<BlankPage />} />
           <Route path="/mountains/rescues" element={<BlankPage />} />
-          <Route path="/research" element={<BlankPage message="coming soon..." />} />
+          <Route path="/research" element={<ResearchPage />} />
+          <Route path="/research/clinical-value-frontier" element={<ClinicalValueFrontierPage />} />
           {PAGES.filter((p) => !BUILT.has(p.path)).map((p) => (
             <Route key={p.path} path={p.path} element={<BlankPage />} />
           ))}
