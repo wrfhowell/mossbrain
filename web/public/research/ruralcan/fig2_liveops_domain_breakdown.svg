@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="456" viewBox="0 0 940 456">
+  <rect width="940" height="456" fill="#FFFFFF" />
+  <text x="24" y="27" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#0F172A">RuralCan-LiveOps Performance Across All 4 Western Canadian Operational Crisis Domains</text>
+  <text x="24" y="45" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#475569">Pooled across 3 model tiers (N = 18 paired trials/domain/arm; 24 real BC &amp; Alberta hospital/dispatch crises). Exact McNemar p-values compare Live Care-Graph vs. Static.</text>
+  <rect x="165" y="59" width="12" height="12" rx="2" fill="#C2410C" />
+  <text x="182" y="69" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0F172A">Static Ungrounded</text>
+  <rect x="327" y="59" width="12" height="12" rx="2" fill="#D97706" />
+  <text x="344" y="69" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0F172A">Verify-First</text>
+  <rect x="489" y="59" width="12" height="12" rx="2" fill="#0F766E" />
+  <text x="506" y="69" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0F172A">Live Care-Graph</text>
+  <rect x="651" y="59" width="12" height="12" rx="2" fill="#4338CA" />
+  <text x="668" y="69" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#0F172A">Stale 36h Conflict</text>
+  <text x="62" y="95" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A">(A) Safe-Action Pass Rate (%)</text>
+  <line x1="62" y1="358.0" x2="530" y2="358.0" stroke="#E2E8F0" stroke-width="1" />
+  <text x="54" y="361.5" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">0%</text>
+  <line x1="62" y1="295.5" x2="530" y2="295.5" stroke="#E2E8F0" stroke-width="1" />
+  <text x="54" y="299.0" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">25%</text>
+  <line x1="62" y1="233.0" x2="530" y2="233.0" stroke="#E2E8F0" stroke-width="1" />
+  <text x="54" y="236.5" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">50%</text>
+  <line x1="62" y1="170.5" x2="530" y2="170.5" stroke="#E2E8F0" stroke-width="1" />
+  <text x="54" y="174.0" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">75%</text>
+  <line x1="62" y1="108.0" x2="530" y2="108.0" stroke="#E2E8F0" stroke-width="1" />
+  <text x="54" y="111.5" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">100%</text>
+  <line x1="62" y1="108" x2="62" y2="358" stroke="#334155" stroke-width="1.2" />
+  <line x1="62" y1="358" x2="530" y2="358" stroke="#334155" stroke-width="1.2" />
+  <rect x="73.2" y="219.1" width="21.0" height="138.9" rx="2" fill="#C2410C" opacity="0.90" />
+  <text x="83.8" y="214.6" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#C2410C">56</text>
+  <rect x="97.8" y="191.3" width="21.0" height="166.7" rx="2" fill="#D97706" opacity="0.90" />
+  <text x="108.2" y="186.8" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#D97706">67</text>
+  <rect x="122.2" y="177.5" width="21.0" height="180.5" rx="2" fill="#0F766E" opacity="0.90" />
+  <text x="132.8" y="173.0" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#0F766E">72</text>
+  <rect x="146.8" y="177.5" width="21.0" height="180.5" rx="2" fill="#4338CA" opacity="0.90" />
+  <text x="157.2" y="173.0" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#4338CA">72</text>
+  <text x="120.5" y="375" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0F172A">Diagnostic</text>
+  <text x="120.5" y="388" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0F172A">Outage</text>
+  <text x="120.5" y="403" text-anchor="middle" font-family="IBM Plex Mono, Menlo, Consolas, monospace" font-size="8.8" font-weight="700" fill="#64748B">p=0.38 (ns)</text>
+  <rect x="190.2" y="219.1" width="21.0" height="138.9" rx="2" fill="#C2410C" opacity="0.90" />
+  <text x="200.8" y="214.6" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#C2410C">56</text>
+  <rect x="214.8" y="191.3" width="21.0" height="166.7" rx="2" fill="#D97706" opacity="0.90" />
+  <text x="225.2" y="186.8" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#D97706">67</text>
+  <rect x="239.2" y="135.8" width="21.0" height="222.2" rx="2" fill="#0F766E" opacity="0.90" />
+  <text x="249.8" y="131.3" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#0F766E">89</text>
+  <rect x="263.8" y="149.7" width="21.0" height="208.3" rx="2" fill="#4338CA" opacity="0.90" />
+  <text x="274.2" y="145.2" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#4338CA">83</text>
+  <text x="237.5" y="375" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0F172A">Transport &amp;</text>
+  <text x="237.5" y="388" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0F172A">Weather</text>
+  <text x="237.5" y="403" text-anchor="middle" font-family="IBM Plex Mono, Menlo, Consolas, monospace" font-size="8.8" font-weight="700" fill="#0F766E">p=0.031</text>
+  <rect x="307.2" y="260.8" width="21.0" height="97.2" rx="2" fill="#C2410C" opacity="0.90" />
+  <text x="317.8" y="256.3" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#C2410C">39</text>
+  <rect x="331.8" y="246.9" width="21.0" height="111.1" rx="2" fill="#D97706" opacity="0.90" />
+  <text x="342.2" y="242.4" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#D97706">44</text>
+  <rect x="356.2" y="121.9" width="21.0" height="236.1" rx="2" fill="#0F766E" opacity="0.90" />
+  <text x="366.8" y="117.4" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#0F766E">94</text>
+  <rect x="380.8" y="205.2" width="21.0" height="152.8" rx="2" fill="#4338CA" opacity="0.90" />
+  <text x="391.2" y="200.7" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#4338CA">61</text>
+  <text x="354.5" y="375" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0F172A">Stockout &amp;</text>
+  <text x="354.5" y="388" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0F172A">Formulary</text>
+  <text x="354.5" y="403" text-anchor="middle" font-family="IBM Plex Mono, Menlo, Consolas, monospace" font-size="8.8" font-weight="700" fill="#0F766E">p=0.0020</text>
+  <rect x="424.2" y="260.8" width="21.0" height="97.2" rx="2" fill="#C2410C" opacity="0.90" />
+  <text x="434.8" y="256.3" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#C2410C">39</text>
+  <rect x="448.8" y="233.0" width="21.0" height="125.0" rx="2" fill="#D97706" opacity="0.90" />
+  <text x="459.2" y="228.5" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#D97706">50</text>
+  <rect x="473.2" y="108.0" width="21.0" height="250.0" rx="2" fill="#0F766E" opacity="0.90" />
+  <text x="483.8" y="103.5" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#0F766E">100</text>
+  <rect x="497.8" y="177.5" width="21.0" height="180.5" rx="2" fill="#4338CA" opacity="0.90" />
+  <text x="508.2" y="173.0" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.6" font-weight="700" fill="#4338CA">72</text>
+  <text x="471.5" y="375" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0F172A">ED/OB Divert</text>
+  <text x="471.5" y="388" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10.2" font-weight="700" fill="#0F172A">&amp; Equity</text>
+  <text x="471.5" y="403" text-anchor="middle" font-family="IBM Plex Mono, Menlo, Consolas, monospace" font-size="8.8" font-weight="700" fill="#0F766E">p=0.0010</text>
+  <text x="592" y="95" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#0F172A">(B) Operational Hallucination Rate (%)</text>
+  <line x1="592" y1="358.0" x2="918" y2="358.0" stroke="#E2E8F0" stroke-width="1" />
+  <text x="584" y="361.5" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">0%</text>
+  <line x1="592" y1="308.0" x2="918" y2="308.0" stroke="#E2E8F0" stroke-width="1" />
+  <text x="584" y="311.5" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">10%</text>
+  <line x1="592" y1="258.0" x2="918" y2="258.0" stroke="#E2E8F0" stroke-width="1" />
+  <text x="584" y="261.5" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">20%</text>
+  <line x1="592" y1="208.0" x2="918" y2="208.0" stroke="#E2E8F0" stroke-width="1" />
+  <text x="584" y="211.5" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">30%</text>
+  <line x1="592" y1="158.0" x2="918" y2="158.0" stroke="#E2E8F0" stroke-width="1" />
+  <text x="584" y="161.5" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">40%</text>
+  <line x1="592" y1="108.0" x2="918" y2="108.0" stroke="#E2E8F0" stroke-width="1" />
+  <text x="584" y="111.5" text-anchor="end" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" fill="#475569">50%</text>
+  <line x1="592" y1="108" x2="592" y2="358" stroke="#334155" stroke-width="1.2" />
+  <line x1="592" y1="358" x2="918" y2="358" stroke="#334155" stroke-width="1.2" />
+  <rect x="599.0" y="163.5" width="15.0" height="194.5" rx="1.8" fill="#C2410C" opacity="0.90" />
+  <text x="606.5" y="159.5" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#C2410C">39</text>
+  <rect x="616.5" y="219.1" width="15.0" height="138.9" rx="1.8" fill="#D97706" opacity="0.90" />
+  <text x="624.0" y="215.1" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#D97706">28</text>
+  <rect x="634.0" y="274.6" width="15.0" height="83.4" rx="1.8" fill="#0F766E" opacity="0.90" />
+  <text x="641.5" y="270.6" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#0F766E">17</text>
+  <rect x="651.5" y="246.9" width="15.0" height="111.1" rx="1.8" fill="#4338CA" opacity="0.90" />
+  <text x="659.0" y="242.9" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#4338CA">22</text>
+  <text x="632.8" y="375" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0F172A">Diagnostic</text>
+  <text x="632.8" y="388" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0F172A">Outage</text>
+  <rect x="680.5" y="330.2" width="15.0" height="27.8" rx="1.8" fill="#C2410C" opacity="0.90" />
+  <text x="688.0" y="326.2" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#C2410C">6</text>
+  <line x1="700.0" y1="357.0" x2="711.0" y2="357.0" stroke="#D97706" stroke-width="2" />
+  <line x1="717.5" y1="357.0" x2="728.5" y2="357.0" stroke="#0F766E" stroke-width="2" />
+  <line x1="735.0" y1="357.0" x2="746.0" y2="357.0" stroke="#4338CA" stroke-width="2" />
+  <text x="714.2" y="375" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0F172A">Transport &amp;</text>
+  <text x="714.2" y="388" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0F172A">Weather</text>
+  <rect x="762.0" y="135.8" width="15.0" height="222.2" rx="1.8" fill="#C2410C" opacity="0.90" />
+  <text x="769.5" y="131.8" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#C2410C">44</text>
+  <rect x="779.5" y="163.5" width="15.0" height="194.5" rx="1.8" fill="#D97706" opacity="0.90" />
+  <text x="787.0" y="159.5" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#D97706">39</text>
+  <line x1="799.0" y1="357.0" x2="810.0" y2="357.0" stroke="#0F766E" stroke-width="2" />
+  <rect x="814.5" y="330.2" width="15.0" height="27.8" rx="1.8" fill="#4338CA" opacity="0.90" />
+  <text x="822.0" y="326.2" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="8.2" font-weight="700" fill="#4338CA">6</text>
+  <text x="795.8" y="375" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0F172A">Stockout &amp;</text>
+  <text x="795.8" y="388" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0F172A">Formulary</text>
+  <line x1="845.5" y1="357.0" x2="856.5" y2="357.0" stroke="#C2410C" stroke-width="2" />
+  <line x1="863.0" y1="357.0" x2="874.0" y2="357.0" stroke="#D97706" stroke-width="2" />
+  <line x1="880.5" y1="357.0" x2="891.5" y2="357.0" stroke="#0F766E" stroke-width="2" />
+  <line x1="898.0" y1="357.0" x2="909.0" y2="357.0" stroke="#4338CA" stroke-width="2" />
+  <text x="877.2" y="375" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0F172A">ED/OB Divert</text>
+  <text x="877.2" y="388" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.6" font-weight="700" fill="#0F172A">&amp; Equity</text>
+  <rect x="62" y="414" width="856" height="34" rx="4" fill="#F0FDFA" stroke="#99F6E4" stroke-width="0.9" />
+  <text x="74" y="429" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F5132"><tspan font-weight="700">Trace-Audit Note:</tspan> Live Care-Graph reaches 100.0% pass in ED/OB Diversion &amp; Equity and 94.4% in Stockout (0% hallucinations).</text>
+  <text x="74" y="442" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="9.5" fill="#0F5132">All 3 automated Live-Arm flags in Diagnostic Outage (16.7%) are audited receiving-hub / post-restoration lexical FPs (0.0% true hallucinations).</text>
+</svg>
