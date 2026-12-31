@@ -1,16 +1,26 @@
 import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
 import DeidFigure from "../components/figures/DeidFigure";
+import NeuronBrakeFigure from "../components/figures/NeuronBrakeFigure";
 import SimFigure from "../components/figures/SimFigure";
 
-const PROJECTS: { repo: string; caption: string; figure: ReactNode }[] = [
+const PROJECTS: { title: string; href: string; internal?: boolean; caption: string; figure: ReactNode }[] = [
   {
-    repo: "https://github.com/wrfhowell/3d-vehicle-simulation-player",
+    title: "clinical-neuron-posttraining (6 Open Models · 1.5B–8.2B · MedQA + MedHallu + ClinSafety)",
+    href: "/research/clinical-safety-brakes",
+    internal: true,
+    caption: "Multi-family 1.5B–8B SwiGLU interpretability & 3-seed 80-step Qwen3-8B SFT/GRPO across MedQA-USMLE (1,273), MedHallu (1,200), ClinSafety, and wild clinical SFT (Med42-8B, OpenBioLLM-8B): middle-third sparsity cliff, 2.16× Hydra proof, and 32-neuron zero-shot SwiGLU-Audit (0.917 CS→MH; +40 AUROC over 4,096-d probe on MH→CS).",
+    figure: <NeuronBrakeFigure />,
+  },
+  {
+    title: "3d-vehicle-simulation-player",
+    href: "https://github.com/wrfhowell/3d-vehicle-simulation-player",
     caption: "3D vehicle simulation for autonomy.",
     figure: <SimFigure />,
   },
   {
-    repo: "https://github.com/wrfhowell/automatic-speech-recognition-service",
+    title: "automatic-speech-recognition-service",
+    href: "https://github.com/wrfhowell/automatic-speech-recognition-service",
     caption: "Tiny BERT deidentification encoder.",
     figure: <DeidFigure />,
   },
@@ -18,16 +28,22 @@ const PROJECTS: { repo: string; caption: string; figure: ReactNode }[] = [
 
 export default function ProjectsPage() {
   return (
-    <main className="mx-auto max-w-[650px] px-4 pt-10 pb-24">
+    <main className="max-w-[680px] px-4 sm:px-8 pt-10 pb-24 text-left">
       <p>
         <Link to="/">← home</Link>
       </p>
       {PROJECTS.map((p) => (
-        <section key={p.repo} className="mt-[1.45em]">
+        <section key={p.href} className="mt-[1.45em]">
           <p>
-            <a href={p.repo} target="_blank" rel="noreferrer" className="visited:text-link">
-              {p.repo.split("/").pop()}
-            </a>
+            {p.internal ? (
+              <Link to={p.href} className="visited:text-link">
+                {p.title}
+              </Link>
+            ) : (
+              <a href={p.href} target="_blank" rel="noreferrer" className="visited:text-link">
+                {p.title}
+              </a>
+            )}
           </p>
           <p>{p.caption}</p>
           {/* One cell of the three-up grid so panels match the homepage figures */}
